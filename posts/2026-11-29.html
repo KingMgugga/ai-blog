@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Poisoned model files on Hugging Face, and why you should plan before you build · Gug on AI</title>
+<meta name="description" content="Downloaded AI model files with hidden malware have reportedly hit about 2,400 people, so today is a good day to check where your local models come from.">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#04050a">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Poisoned model files on Hugging Face, and why you should plan before you build · Gug on AI">
+<meta property="og:description" content="Downloaded AI model files with hidden malware have reportedly hit about 2,400 people, so today is a good day to check where your local models come from.">
+<meta property="og:site_name" content="Gug on AI">
+<meta property="og:url" content="https://ai.sliceanalytics.xyz/posts/2026-11-29.html">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:creator" content="@0xGug">
+<link rel="canonical" href="https://ai.sliceanalytics.xyz/posts/2026-11-29.html">
+<link rel="preload" href="../fonts/outfit.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../fonts/syne.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../style.css">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="alternate" type="application/rss+xml" title="Gug on AI" href="../feed.xml">
+</head>
+<body>
+<header class="site">
+<a class="brand" href="../index.html"><svg class="mark" aria-hidden="true" viewBox="-106 -106 212 212"><path fill="#C8172A" d="M0 0L0 -100A100 100 0 0 1 70.71 -70.71Z" transform="translate(0.65 -1.57)"/><path fill="#2193CB" d="M0 0L36.42 -36.42A51.5 51.5 0 0 1 51.5 0Z" transform="translate(1.57 -0.65)"/><path fill="#FFD906" d="M0 0L100 0A100 100 0 0 1 70.71 70.71Z" transform="translate(1.57 0.65)"/><path fill="#77C14B" d="M0 0L36.42 36.42A51.5 51.5 0 0 1 0 51.5Z" transform="translate(0.65 1.57)"/><path fill="#2193CB" d="M0 0L0 100A100 100 0 0 1 -70.71 70.71Z" transform="translate(-0.65 1.57)"/><path fill="#FFD906" d="M0 0L-55.51 55.51A78.5 78.5 0 0 1 -78.5 0Z" transform="translate(-1.57 0.65)"/><path fill="#C8172A" d="M0 0L-78.5 0A78.5 78.5 0 0 1 -55.51 -55.51Z" transform="translate(-1.57 -0.65)"/><path fill="#77C14B" d="M0 0L-70.71 -70.71A100 100 0 0 1 0 -100Z" transform="translate(-0.65 -1.57)"/></svg><span>Gug on AI</span></a>
+<a class="rss" href="../feed.xml">RSS</a>
+</header>
+<main>
+<article>
+<p class="meta"><time datetime="2026-11-29">Nov 29, 2026</time> · Daily</p>
+<h1>Poisoned model files on Hugging Face, and why you should plan before you build</h1>
+<p class="dek">Downloaded AI model files with hidden malware have reportedly hit about 2,400 people, so today is a good day to check where your local models come from.</p>
+<figure class="viz" data-viz="flow">
+<figcaption>Plan then execute</figcaption>
+<ol class="viz-flow">
+<li><strong>Describe the goal</strong><span>Say what you want, and ask for no code yet</span></li>
+<li><strong>Get a plan</strong><span>The AI lists numbered steps and files it will touch</span></li>
+<li><strong>Review and fix</strong><span>You correct wrong steps or add missing ones</span></li>
+<li><strong>Execute step by step</strong><span>The AI does one step, then pauses for a check</span></li>
+</ol>
+</figure>
+<section>
+<h2>What matters today</h2>
+<ol class="items">
+<li><h3><a href="https://malspark.com/blog/malicious-gguf-models-hugging-face/">GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims</a></h3>
+<p>A report says model files in the GGUF format on Hugging Face, the big public site for sharing AI models, were carrying hidden malware and have reached about 2,400 victims. GGUF is the file format many people download to run a language model on their own computer, through tools like Ollama or llama.cpp. If you grab models from random uploaders, a model file is now something to treat like any other program you download from a stranger.</p>
+<div class="item-block example"><p class="block-label">Real-world example</p>
+<p>A freelance bookkeeper wants a private assistant that never sends client data to the cloud, so she downloads a popular-looking model from an account she has never heard of. With this risk in mind, she could stop and pick a version published by the original model maker or a well-known uploader instead.</p></div>
+<div class="item-block use"><p class="block-label">How you could use it</p>
+<p>If your app or scripts download models automatically, pin them to specific trusted publishers and exact files rather than whatever appears in a search. Keep a short list of approved sources, check that each file matches what the publisher lists before you use it, and run local model tools under a normal user account instead of an administrator one. If you share a setup guide with others, tell them which uploader to use, not just the model name.</p></div></li>
+</ol>
+</section>
+<section class="worth">
+<h2>Worth knowing</h2>
+<ol class="items">
+<li><h3><a href="https://github.com/openai/codex/releases/tag/rust-v0.172.0">openai/codex 0.172.0</a></h3>
+<p>OpenAI&#39;s Codex coding agent, version 0.172.0, added Tab completion for slash command arguments, links from search results back to past conversations, easier navigation between groups of tasks, and support for optional stdio MCP servers. MCP, the Model Context Protocol, is a common way to plug extra tools into an AI assistant, and stdio means the tool runs as a small program on your own machine. Small changes like these make a terminal agent quicker to steer day to day.</p>
+<div class="item-block example"><p class="block-label">Real-world example</p>
+<p>A support team lead running several agent tasks at once, such as drafting help articles and tidying a ticket export, could jump between task groups instead of scrolling, and find last week&#39;s conversation through search.</p></div>
+<div class="item-block use"><p class="block-label">How you could use it</p>
+<p>If you use Codex, update and try the Tab completion on your most used slash commands to save typing. If you have a local tool connected through MCP that you only sometimes need, check whether it fits the new optional setup so the agent still starts cleanly when that tool is not around.</p></div></li>
+</ol>
+</section>
+<aside class="technique">
+<p class="kicker">Technique of the day</p>
+<h2>Plan then execute</h2>
+<p>Plan then execute means you ask the AI to write out a step by step plan before it touches any code. You read the plan, fix anything wrong or missing, and only then let it work through the steps one at a time. This catches misunderstandings while they are cheap to fix, and gives you a checklist to judge progress against. It works especially well for changes that touch several files.</p>
+<p class="try-label">Try it</p>
+<pre><code>Before your next feature, send this to your coding agent:
+Do not write any code yet. Read the relevant files, then give me a numbered plan for this change: [describe the change].
+For each step, list the files you will touch and how we will know it worked.
+Wait for my approval, then do one step at a time and stop after each so I can check.</code></pre>
+</aside>
+</article>
+<nav class="back"><a href="../index.html">← All posts</a></nav>
+</main>
+<footer class="site">
+<p>Written by <a href="https://x.com/0xGug" rel="me">Gug</a> · <a href="https://x.com/0xGug" rel="me">@0xGug on X</a></p><p>A notebook from <a href="https://sliceanalytics.xyz/">Slice Analytics</a> · <a href="../feed.xml">RSS</a> · © 2026</p>
+</footer>
+</body>
+</html>
