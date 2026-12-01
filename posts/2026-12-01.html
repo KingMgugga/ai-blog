@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Smarter code reviews, search across photos and video, and cleaner documents · Gug on AI</title>
+<meta name="description" content="A Claude Code update gives you more control over reviews and workflows, and two new open models make search and document handling easier to build.">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#04050a">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Smarter code reviews, search across photos and video, and cleaner documents · Gug on AI">
+<meta property="og:description" content="A Claude Code update gives you more control over reviews and workflows, and two new open models make search and document handling easier to build.">
+<meta property="og:site_name" content="Gug on AI">
+<meta property="og:url" content="https://ai.sliceanalytics.xyz/posts/2026-12-01.html">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:creator" content="@0xGug">
+<link rel="canonical" href="https://ai.sliceanalytics.xyz/posts/2026-12-01.html">
+<link rel="preload" href="../fonts/outfit.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../fonts/syne.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../style.css">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="alternate" type="application/rss+xml" title="Gug on AI" href="../feed.xml">
+</head>
+<body>
+<header class="site">
+<a class="brand" href="../index.html"><svg class="mark" aria-hidden="true" viewBox="-106 -106 212 212"><path fill="#C8172A" d="M0 0L0 -100A100 100 0 0 1 70.71 -70.71Z" transform="translate(0.65 -1.57)"/><path fill="#2193CB" d="M0 0L36.42 -36.42A51.5 51.5 0 0 1 51.5 0Z" transform="translate(1.57 -0.65)"/><path fill="#FFD906" d="M0 0L100 0A100 100 0 0 1 70.71 70.71Z" transform="translate(1.57 0.65)"/><path fill="#77C14B" d="M0 0L36.42 36.42A51.5 51.5 0 0 1 0 51.5Z" transform="translate(0.65 1.57)"/><path fill="#2193CB" d="M0 0L0 100A100 100 0 0 1 -70.71 70.71Z" transform="translate(-0.65 1.57)"/><path fill="#FFD906" d="M0 0L-55.51 55.51A78.5 78.5 0 0 1 -78.5 0Z" transform="translate(-1.57 0.65)"/><path fill="#C8172A" d="M0 0L-78.5 0A78.5 78.5 0 0 1 -55.51 -55.51Z" transform="translate(-1.57 -0.65)"/><path fill="#77C14B" d="M0 0L-70.71 -70.71A100 100 0 0 1 0 -100Z" transform="translate(-0.65 -1.57)"/></svg><span>Gug on AI</span></a>
+<a class="rss" href="../feed.xml">RSS</a>
+</header>
+<main>
+<article>
+<p class="meta"><time datetime="2026-12-01">Dec 1, 2026</time> · Daily</p>
+<h1>Smarter code reviews, search across photos and video, and cleaner documents</h1>
+<p class="dek">A Claude Code update gives you more control over reviews and workflows, and two new open models make search and document handling easier to build.</p>
+<figure class="viz" data-viz="flow">
+<figcaption>How an LLM judge works</figcaption>
+<ol class="viz-flow">
+<li><strong>Write the rubric</strong><span>List what a good answer must include</span></li>
+<li><strong>Generate answers</strong><span>Run your app&#39;s prompt on test questions</span></li>
+<li><strong>Judge grades each</strong><span>A second model scores answers against the rubric</span></li>
+<li><strong>Spot-check grades</strong><span>Review some grades yourself to trust the judge</span></li>
+</ol>
+</figure>
+<section>
+<h2>What matters today</h2>
+<ol class="items">
+<li><h3><a href="https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md">claude-code 2.1.333</a></h3>
+<p>Claude Code 2.1.333 makes three practical changes. The /code-review command now reads a REVIEW.md file, so you can write down in one place what a review in your project should pay attention to. Claude can also stop a single agent inside a running workflow without stopping everything, and there is a new error code for when you hit a spending limit.</p>
+<div class="item-block example"><p class="block-label">Real-world example</p>
+<p>A two-person agency could put its house rules in REVIEW.md, such as &#39;never log customer emails&#39; and &#39;every new screen needs a loading state&#39;, so every review checks for them. If one helper agent in a long workflow goes off track, it could be stopped while the rest keep working.</p></div>
+<div class="item-block use"><p class="block-label">How you could use it</p>
+<p>Write a short REVIEW.md with the mistakes you keep catching by hand, and let /code-review check for them every time. If you script Claude Code or run it unattended, watch for the new spend-limit error code. Your script can then stop cleanly or send you an alert instead of failing with a confusing error.</p></div></li>
+<li><h3><a href="https://mistral.ai/news/mistral-multimodal-embed/">Introducing Mistral Multimodal Embed</a></h3>
+<p>Mistral released Clipstral, a small model for making embeddings of images, video and text in many languages. An embedding turns a piece of content into a list of numbers, so similar things end up close together and you can search by meaning instead of exact words. It is open-weight, which means you can download it and run it on your own machine or server.</p>
+<div class="item-block example"><p class="block-label">Real-world example</p>
+<p>A secondhand furniture shop could let customers type &#39;mid-century wooden chair&#39; in Spanish or English and get matching photos from its stock, even when no listing uses those words.</p></div>
+<div class="item-block use"><p class="block-label">How you could use it</p>
+<ol class="steps">
+<li>Collect a folder of product photos, short clips or help articles.</li>
+<li>Run each one through Clipstral to get its embedding.</li>
+<li>Store the embeddings in a simple vector database, which is a store built for finding the closest matches.</li>
+<li>Embed each user&#39;s search text the same way and return the nearest items.</li>
+<li>Add a feature where a user uploads a photo to find look-alike items.</li>
+</ol></div></li>
+<li><h3><a href="https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models">Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion</a></h3>
+<p>IBM released Granite Docling V2, a set of compact models that can read pages as images and convert whole documents into usable text in one step. Compact means they are small enough to run cheaply. That matters because getting clean text out of messy files is often the first problem in any app that works with documents.</p>
+<div class="item-block example"><p class="block-label">Real-world example</p>
+<p>A physiotherapy clinic could turn stacks of scanned intake forms and referral letters into clean text that its booking system and an AI assistant can actually read.</p></div>
+<div class="item-block use"><p class="block-label">How you could use it</p>
+<p>Put Granite Docling V2 at the front of any pipeline that ingests PDFs or scans, before you send content to a chatbot or search index. Cleaner input usually means better answers from whatever comes next. Since the models are small, you could also try running document conversion locally, so sensitive files never leave your machine.</p></div></li>
+</ol>
+</section>
+<section class="worth">
+<h2>Worth knowing</h2>
+<ol class="items">
+<li><h3><a href="https://devnull.land/amd-specific-llama-cpp">AMD-specific fork of llama.cpp</a></h3>
+<p>There is a version of llama.cpp tuned specifically for AMD graphics cards. llama.cpp is a popular free tool for running language models on your own computer. Most local AI tooling is built for Nvidia cards first, so this gives AMD owners a better route to running models at home.</p>
+<div class="item-block example"><p class="block-label">Real-world example</p>
+<p>A freelancer with an AMD gaming PC could run a local model to draft client emails and summarize notes, without paying per request or sending anything to the cloud.</p></div>
+<div class="item-block use"><p class="block-label">How you could use it</p>
+<p>If you have an AMD graphics card, try this fork before buying new hardware or paying for an API. It works well for private prototypes, offline tools, or testing prompts at no cost before you move to a hosted model.</p></div></li>
+</ol>
+</section>
+<aside class="technique">
+<p class="kicker">Technique of the day</p>
+<h2>LLM judge</h2>
+<p>An LLM judge means using one AI model to grade the answers of another, the way a teacher marks homework against a rubric. You give the judge the question, the answer and clear criteria, and ask for a score with a short reason. It lets you check hundreds of outputs quickly whenever you change a prompt or switch models. It works best when the criteria are specific and you spot-check some of its grades yourself.</p>
+<p class="try-label">Try it</p>
+<pre><code>Paste this into Claude, then fill in the brackets:
+You are a strict grader. Question: [question]. Answer: [answer].
+Score 1-5 on each: correct, complete, clear.
+Give one sentence of reasoning per score, then a final PASS or FAIL.
+FAIL if any score is below 3.</code></pre>
+</aside>
+</article>
+<nav class="back"><a href="../index.html">← All posts</a></nav>
+</main>
+<footer class="site">
+<p>Written by <a href="https://x.com/0xGug" rel="me">Gug</a> · <a href="https://x.com/0xGug" rel="me">@0xGug on X</a></p><p>A notebook from <a href="https://sliceanalytics.xyz/">Slice Analytics</a> · <a href="../feed.xml">RSS</a> · © 2026</p>
+</footer>
+</body>
+</html>

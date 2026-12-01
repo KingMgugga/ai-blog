@@ -6,7 +6,14 @@
 <description>What shipped in AI today, plus one technique to try.</description>
 <language>en</language>
 <atom:link href="https://ai.sliceanalytics.xyz/feed.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Mon, 30 Nov 2026 07:00:00 +0000</lastBuildDate>
+<lastBuildDate>Tue, 01 Dec 2026 07:00:00 +0000</lastBuildDate>
+<item>
+<title>Smarter code reviews, search across photos and video, and cleaner documents</title>
+<link>https://ai.sliceanalytics.xyz/posts/2026-12-01.html</link>
+<guid isPermaLink="true">https://ai.sliceanalytics.xyz/posts/2026-12-01.html</guid>
+<pubDate>Tue, 01 Dec 2026 07:00:00 +0000</pubDate>
+<description>A Claude Code update gives you more control over reviews and workflows, and two new open models make search and document handling easier to build.</description>
+</item>
 <item>
 <title>Watch your agent quota, and keep secrets out of config files</title>
 <link>https://ai.sliceanalytics.xyz/posts/2026-11-30.html</link>
