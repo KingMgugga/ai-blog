@@ -6,7 +6,14 @@
 <description>What shipped in AI today, plus one technique to try.</description>
 <language>en</language>
 <atom:link href="https://ai.sliceanalytics.xyz/feed.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Tue, 01 Dec 2026 07:00:00 +0000</lastBuildDate>
+<lastBuildDate>Wed, 02 Dec 2026 07:00:00 +0000</lastBuildDate>
+<item>
+<title>Cheaper pauses, your own review rules, and live transcripts</title>
+<link>https://ai.sliceanalytics.xyz/posts/2026-12-02.html</link>
+<guid isPermaLink="true">https://ai.sliceanalytics.xyz/posts/2026-12-02.html</guid>
+<pubDate>Wed, 02 Dec 2026 07:00:00 +0000</pubDate>
+<description>Why a coffee break can make an AI session cost more, plus two tools worth trying this week.</description>
+</item>
 <item>
 <title>Smarter code reviews, search across photos and video, and cleaner documents</title>
 <link>https://ai.sliceanalytics.xyz/posts/2026-12-01.html</link>

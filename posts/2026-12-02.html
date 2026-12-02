@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cheaper pauses, your own review rules, and live transcripts · Gug on AI</title>
+<meta name="description" content="Why a coffee break can make an AI session cost more, plus two tools worth trying this week.">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#04050a">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Cheaper pauses, your own review rules, and live transcripts · Gug on AI">
+<meta property="og:description" content="Why a coffee break can make an AI session cost more, plus two tools worth trying this week.">
+<meta property="og:site_name" content="Gug on AI">
+<meta property="og:url" content="https://ai.sliceanalytics.xyz/posts/2026-12-02.html">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:creator" content="@0xGug">
+<link rel="canonical" href="https://ai.sliceanalytics.xyz/posts/2026-12-02.html">
+<link rel="preload" href="../fonts/outfit.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../fonts/syne.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../style.css">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="alternate" type="application/rss+xml" title="Gug on AI" href="../feed.xml">
+</head>
+<body>
+<header class="site">
+<a class="brand" href="../index.html"><svg class="mark" aria-hidden="true" viewBox="-106 -106 212 212"><path fill="#C8172A" d="M0 0L0 -100A100 100 0 0 1 70.71 -70.71Z" transform="translate(0.65 -1.57)"/><path fill="#2193CB" d="M0 0L36.42 -36.42A51.5 51.5 0 0 1 51.5 0Z" transform="translate(1.57 -0.65)"/><path fill="#FFD906" d="M0 0L100 0A100 100 0 0 1 70.71 70.71Z" transform="translate(1.57 0.65)"/><path fill="#77C14B" d="M0 0L36.42 36.42A51.5 51.5 0 0 1 0 51.5Z" transform="translate(0.65 1.57)"/><path fill="#2193CB" d="M0 0L0 100A100 100 0 0 1 -70.71 70.71Z" transform="translate(-0.65 1.57)"/><path fill="#FFD906" d="M0 0L-55.51 55.51A78.5 78.5 0 0 1 -78.5 0Z" transform="translate(-1.57 0.65)"/><path fill="#C8172A" d="M0 0L-78.5 0A78.5 78.5 0 0 1 -55.51 -55.51Z" transform="translate(-1.57 -0.65)"/><path fill="#77C14B" d="M0 0L-70.71 -70.71A100 100 0 0 1 0 -100Z" transform="translate(-0.65 -1.57)"/></svg><span>Gug on AI</span></a>
+<a class="rss" href="../feed.xml">RSS</a>
+</header>
+<main>
+<article>
+<p class="meta"><time datetime="2026-12-02">Dec 2, 2026</time> · Daily</p>
+<h1>Cheaper pauses, your own review rules, and live transcripts</h1>
+<p class="dek">Why a coffee break can make an AI session cost more, plus two tools worth trying this week.</p>
+<figure class="viz" data-viz="flow">
+<figcaption>How a prompt cache helps, and when it stops</figcaption>
+<ol class="viz-flow">
+<li><strong>Stable text first</strong><span>Put instructions and reference documents at the top.</span></li>
+<li><strong>First call saves</strong><span>The service stores that opening part for a limited time.</span></li>
+<li><strong>Next call reuses</strong><span>Only the new part at the end needs full processing.</span></li>
+<li><strong>Long pause expires</strong><span>After too long a gap, the opening is processed again.</span></li>
+</ol>
+</figure>
+<section>
+<h2>What matters today</h2>
+<ol class="items">
+<li><h3><a href="https://www.requesty.ai/blog/claude-5-minute-prompt-cache">Claude 5-minute prompt cache vs GPT 30-minute cache: the cost of pauses</a></h3>
+<p>A new analysis compares how long Claude and GPT keep a prompt cache, which is a temporary saved copy of the text you already sent so it does not have to be processed from scratch each time. It puts Claude&#39;s at 5 minutes and GPT&#39;s at 30 minutes, and looks at what pauses cost in agent sessions, where an AI works through many steps. If you stop to think, read or answer a message, your next step may cost more.</p>
+<div class="item-block example"><p class="block-label">Real-world example</p>
+<p>A freelancer could have an AI working through a long contract, take a 10-minute phone call and come back. Under the windows described, a 5-minute cache would have run out during the call, while a 30-minute cache would still be there.</p></div>
+<div class="item-block use"><p class="block-label">How you could use it</p>
+<p>If your app pauses for human approval, look at how long those pauses usually last. You could group questions so people answer several at once, or start a fresh session from a short summary after a long break. Compare the cost of a steady session with one full of gaps before choosing a model.</p></div>
+<figure class="src-image"><a href="https://www.requesty.ai/blog/claude-5-minute-prompt-cache"><img src="https://www.requesty.ai/blog/claude-5-minute-prompt-cache/og.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" alt="Preview image from www.requesty.ai"></a><figcaption>Image: www.requesty.ai</figcaption></figure></li>
+<li><h3><a href="https://github.com/anthropics/claude-code/releases/tag/v2.1.333">anthropics/claude-code v2.1.333</a></h3>
+<p>Claude Code 2.1.333 adds support for a REVIEW.md file in its /code-review command, giving you a file for review guidance. You can also stop one running workflow agent (a helper working on part of a larger job). The gateway gains a clear error code, spend_limit_reached.</p>
+<div class="item-block example"><p class="block-label">Real-world example</p>
+<p>A two-person team running a clinic booking site could write down that every change must handle time zones and never log patient names. They could then keep those points in one file instead of repeating them for each review.</p></div>
+<div class="item-block use"><p class="block-label">How you could use it</p>
+<p>Write a short REVIEW.md with the mistakes you most want caught and the things you do not want comments on. Start with five lines, run /code-review on a small change and adjust the wording. If you use the gateway, you could watch for the new error code and show a clear message when a budget runs out.</p></div></li>
+<li><h3><a href="https://mistral.ai/news/voxtral-transcribe-3-tech-deep-dive/">Voxtral Transcribe 3: Under the hood.</a></h3>
+<p>Mistral has published details of Voxtral Transcribe 3, which turns speech into text in real time across more than 50 languages. It also does diarization, which means working out who is speaking at each moment. That matters for any recording where two or more people talk.</p>
+<div class="item-block example"><p class="block-label">Real-world example</p>
+<p>A housing charity could record a meeting between a caseworker and a tenant and get a transcript that separates the two voices. The caseworker could then check who agreed to do what.</p></div>
+<div class="item-block use"><p class="block-label">How you could use it</p>
+<ol class="steps">
+<li>Pick one kind of conversation, such as a weekly planning call.</li>
+<li>Get permission from everyone, then record a short sample.</li>
+<li>Transcribe it with speaker separation turned on.</li>
+<li>Ask an AI model to list decisions and tasks by speaker.</li>
+<li>Check the result against the recording before relying on it.</li>
+</ol></div></li>
+</ol>
+</section>
+<section class="worth">
+<h2>Worth knowing</h2>
+<ol class="items">
+<li><h3><a href="https://huggingface.co/blog/allenai/olmicro">Introducing Olmicro: Small, efficient hybrid models built in the open</a></h3>
+<p>Ai2 introduced Olmicro, a family of small, efficient language models released fully in the open. They use a hybrid design, meaning they combine more than one way of processing text. Small open models can be worth a look for narrow jobs that do not need a large one.</p>
+<div class="item-block example"><p class="block-label">Real-world example</p>
+<p>A garden centre could test a small model on sorting incoming emails into orders, plant questions and complaints, while a person handles anything unclear.</p></div>
+<div class="item-block use"><p class="block-label">How you could use it</p>
+<p>Choose one simple, repeated task and collect a few dozen examples with the right answers. Try a small open model and your current model on the same set. If the small one is accurate enough, it could take over that step; check its license and hardware needs first.</p></div></li>
+</ol>
+</section>
+<aside class="technique">
+<p class="kicker">Technique of the day</p>
+<h2>Prompt caching</h2>
+<p>Prompt caching lets an AI service reuse the opening part of a prompt instead of processing it from scratch on every call. It works best when the part that stays the same, such as instructions and reference documents, comes first and the changing part comes last. Even a small edit near the top can prevent reuse of what follows. The saved copy also expires, so long gaps between calls can undo the benefit.</p>
+<p class="try-label">Try it</p>
+<pre><code>Paste this into Claude Code in a project that calls an AI model:
+Find every place this project builds a prompt.
+For each one, list which parts stay the same between calls
+and which parts change, such as dates, names or user input.
+Show me how to move the stable parts first and the changing
+parts last. Check how caching works for the provider I use.
+Do not edit anything yet.</code></pre>
+</aside>
+</article>
+<nav class="back"><a href="../index.html">← All posts</a></nav>
+</main>
+<footer class="site">
+<p>Written by <a href="https://x.com/0xGug" rel="me">Gug</a> · <a href="https://x.com/0xGug" rel="me">@0xGug on X</a></p><p>A notebook from <a href="https://sliceanalytics.xyz/">Slice Analytics</a> · <a href="../feed.xml">RSS</a> · © 2026</p>
+</footer>
+</body>
+</html>
