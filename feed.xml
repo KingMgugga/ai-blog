@@ -6,7 +6,14 @@
 <description>What shipped in AI today, plus one technique to try.</description>
 <language>en</language>
 <atom:link href="https://ai.sliceanalytics.xyz/feed.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Wed, 02 Dec 2026 07:00:00 +0000</lastBuildDate>
+<lastBuildDate>Thu, 03 Dec 2026 07:00:00 +0000</lastBuildDate>
+<item>
+<title>Remote tools in Claude Code, a 1M-context model, and keeping long chats tidy</title>
+<link>https://ai.sliceanalytics.xyz/posts/2026-12-03.html</link>
+<guid isPermaLink="true">https://ai.sliceanalytics.xyz/posts/2026-12-03.html</guid>
+<pubDate>Thu, 03 Dec 2026 07:00:00 +0000</pubDate>
+<description>Two practical updates for builders today, plus a simple habit for keeping long AI sessions focused.</description>
+</item>
 <item>
 <title>Cheaper pauses, your own review rules, and live transcripts</title>
 <link>https://ai.sliceanalytics.xyz/posts/2026-12-02.html</link>

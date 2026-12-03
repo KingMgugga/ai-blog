@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Remote tools in Claude Code, a 1M-context model, and keeping long chats tidy · Gug on AI</title>
+<meta name="description" content="Two practical updates for builders today, plus a simple habit for keeping long AI sessions focused.">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#04050a">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Remote tools in Claude Code, a 1M-context model, and keeping long chats tidy · Gug on AI">
+<meta property="og:description" content="Two practical updates for builders today, plus a simple habit for keeping long AI sessions focused.">
+<meta property="og:site_name" content="Gug on AI">
+<meta property="og:url" content="https://ai.sliceanalytics.xyz/posts/2026-12-03.html">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:creator" content="@0xGug">
+<link rel="canonical" href="https://ai.sliceanalytics.xyz/posts/2026-12-03.html">
+<link rel="preload" href="../fonts/outfit.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../fonts/syne.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../style.css">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="alternate" type="application/rss+xml" title="Gug on AI" href="../feed.xml">
+</head>
+<body>
+<header class="site">
+<a class="brand" href="../index.html"><svg class="mark" aria-hidden="true" viewBox="-106 -106 212 212"><path fill="#C8172A" d="M0 0L0 -100A100 100 0 0 1 70.71 -70.71Z" transform="translate(0.65 -1.57)"/><path fill="#2193CB" d="M0 0L36.42 -36.42A51.5 51.5 0 0 1 51.5 0Z" transform="translate(1.57 -0.65)"/><path fill="#FFD906" d="M0 0L100 0A100 100 0 0 1 70.71 70.71Z" transform="translate(1.57 0.65)"/><path fill="#77C14B" d="M0 0L36.42 36.42A51.5 51.5 0 0 1 0 51.5Z" transform="translate(0.65 1.57)"/><path fill="#2193CB" d="M0 0L0 100A100 100 0 0 1 -70.71 70.71Z" transform="translate(-0.65 1.57)"/><path fill="#FFD906" d="M0 0L-55.51 55.51A78.5 78.5 0 0 1 -78.5 0Z" transform="translate(-1.57 0.65)"/><path fill="#C8172A" d="M0 0L-78.5 0A78.5 78.5 0 0 1 -55.51 -55.51Z" transform="translate(-1.57 -0.65)"/><path fill="#77C14B" d="M0 0L-70.71 -70.71A100 100 0 0 1 0 -100Z" transform="translate(-0.65 -1.57)"/></svg><span>Gug on AI</span></a>
+<a class="rss" href="../feed.xml">RSS</a>
+</header>
+<main>
+<article>
+<p class="meta"><time datetime="2026-12-03">Dec 3, 2026</time> · Daily</p>
+<h1>Remote tools in Claude Code, a 1M-context model, and keeping long chats tidy</h1>
+<p class="dek">Two practical updates for builders today, plus a simple habit for keeping long AI sessions focused.</p>
+<figure class="viz" data-viz="flow">
+<figcaption>How context compaction works</figcaption>
+<ol class="viz-flow">
+<li><strong>Session grows long</strong><span>Old messages fill up the context window</span></li>
+<li><strong>Summarize the history</strong><span>Keep goals, decisions, current state and open issues</span></li>
+<li><strong>Replace old messages</strong><span>The short summary takes the place of the full history</span></li>
+<li><strong>Continue working</strong><span>More room for new work, with less noise</span></li>
+</ol>
+</figure>
+<section>
+<h2>What matters today</h2>
+<ol class="items">
+<li><h3><a href="https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md">claude-code 2.1.335</a></h3>
+<p>Claude Code 2.1.335 lets you add remote MCP servers as claude.ai connectors straight from the terminal. MCP (Model Context Protocol) is a standard way to plug outside tools and data into an AI assistant, and a remote server is one that runs online rather than on your own machine. This update also adds more Tab completion and lets you click to view files.</p>
+<div class="item-block example"><p class="block-label">Real-world example</p>
+<p>A small bookkeeping firm could run a remote MCP server that reads its invoice system. Someone could add it as a connector from the terminal, then ask Claude to pull last month&#39;s unpaid invoices without leaving their coding session.</p></div>
+<div class="item-block use"><p class="block-label">How you could use it</p>
+<p>If you already run an MCP server online, you could register it as a connector in one terminal step instead of setting it up somewhere else. You could also build a small remote MCP server around a tool your team uses every day, like a ticket queue or a product catalog, and plug it in this way.</p></div></li>
+<li><h3><a href="https://mistral.ai/news/glm-5-4/">GLM-5.4 is now available on Mistral Cloud, on day zero.</a></h3>
+<p>Mistral Cloud now offers the GLM-5.4 model, available from the day it was released. It supports advanced reasoning, accepts images as input, and has a 1M-token context window, meaning it can take in roughly a very large book&#39;s worth of text in a single request.</p>
+<div class="item-block example"><p class="block-label">Real-world example</p>
+<p>A property management office could hand the model a full stack of lease agreements plus photos of a damaged unit, then ask which lease clauses apply to the repair.</p></div>
+<div class="item-block use"><p class="block-label">How you could use it</p>
+<p>If your app has to read long documents or whole codebases at once, this is one more model to test against what you use now. You could try it for tasks that mix images and long text, such as checking scanned forms against a lengthy policy document, and compare the answers and costs before switching anything.</p></div></li>
+</ol>
+</section>
+
+<aside class="technique">
+<p class="kicker">Technique of the day</p>
+<h2>Context compaction</h2>
+<p>Every AI chat has a limit on how much text it can keep in view at once, called the context window. In long sessions that space fills up with old back-and-forth that no longer matters, and the model can lose track of what&#39;s important. Context compaction means swapping that long history for a short summary of the key decisions, current state and next steps, then carrying on from there. You keep the thread going without dragging along every old message.</p>
+<p class="try-label">Try it</p>
+<pre><code>In Claude Code, during a long session, run:
+/compact Keep the goal, the decisions we made, files changed, and open bugs. Drop exploratory dead ends.
+Then ask: &quot;What are we doing next?&quot; to check the summary kept what matters.</code></pre>
+</aside>
+</article>
+<nav class="back"><a href="../index.html">← All posts</a></nav>
+</main>
+<footer class="site">
+<p>Written by <a href="https://x.com/0xGug" rel="me">Gug</a> · <a href="https://x.com/0xGug" rel="me">@0xGug on X</a></p><p>A notebook from <a href="https://sliceanalytics.xyz/">Slice Analytics</a> · <a href="../feed.xml">RSS</a> · © 2026</p>
+</footer>
+</body>
+</html>
