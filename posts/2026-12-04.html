@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Easier remote tools in Claude Code, and Codex cloud chats from the terminal · Gug on AI</title>
+<meta name="description" content="Two small tool updates that change how you wire up and run your coding agents, plus a look at hooks.">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#04050a">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Easier remote tools in Claude Code, and Codex cloud chats from the terminal · Gug on AI">
+<meta property="og:description" content="Two small tool updates that change how you wire up and run your coding agents, plus a look at hooks.">
+<meta property="og:site_name" content="Gug on AI">
+<meta property="og:url" content="https://ai.sliceanalytics.xyz/posts/2026-12-04.html">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:creator" content="@0xGug">
+<link rel="canonical" href="https://ai.sliceanalytics.xyz/posts/2026-12-04.html">
+<link rel="preload" href="../fonts/outfit.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../fonts/syne.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../style.css">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="alternate" type="application/rss+xml" title="Gug on AI" href="../feed.xml">
+</head>
+<body>
+<header class="site">
+<a class="brand" href="../index.html"><svg class="mark" aria-hidden="true" viewBox="-106 -106 212 212"><path fill="#C8172A" d="M0 0L0 -100A100 100 0 0 1 70.71 -70.71Z" transform="translate(0.65 -1.57)"/><path fill="#2193CB" d="M0 0L36.42 -36.42A51.5 51.5 0 0 1 51.5 0Z" transform="translate(1.57 -0.65)"/><path fill="#FFD906" d="M0 0L100 0A100 100 0 0 1 70.71 70.71Z" transform="translate(1.57 0.65)"/><path fill="#77C14B" d="M0 0L36.42 36.42A51.5 51.5 0 0 1 0 51.5Z" transform="translate(0.65 1.57)"/><path fill="#2193CB" d="M0 0L0 100A100 100 0 0 1 -70.71 70.71Z" transform="translate(-0.65 1.57)"/><path fill="#FFD906" d="M0 0L-55.51 55.51A78.5 78.5 0 0 1 -78.5 0Z" transform="translate(-1.57 0.65)"/><path fill="#C8172A" d="M0 0L-78.5 0A78.5 78.5 0 0 1 -55.51 -55.51Z" transform="translate(-1.57 -0.65)"/><path fill="#77C14B" d="M0 0L-70.71 -70.71A100 100 0 0 1 0 -100Z" transform="translate(-0.65 -1.57)"/></svg><span>Gug on AI</span></a>
+<a class="rss" href="../feed.xml">RSS</a>
+</header>
+<main>
+<article>
+<p class="meta"><time datetime="2026-12-04">Dec 4, 2026</time> · Daily</p>
+<h1>Easier remote tools in Claude Code, and Codex cloud chats from the terminal</h1>
+<p class="dek">Two small tool updates that change how you wire up and run your coding agents, plus a look at hooks.</p>
+<figure class="viz" data-viz="flow">
+<figcaption>How a hook runs</figcaption>
+<ol class="viz-flow">
+<li><strong>You set a rule</strong><span>Pick a moment and a command in your settings file</span></li>
+<li><strong>Claude does work</strong><span>For example it edits or writes a file</span></li>
+<li><strong>Hook fires</strong><span>Claude Code runs your command automatically</span></li>
+<li><strong>Result applied</strong><span>Code gets formatted, checked or blocked as you chose</span></li>
+</ol>
+</figure>
+<section>
+<h2>What matters today</h2>
+<ol class="items">
+<li><h3><a href="https://github.com/anthropics/claude-code/releases/tag/v2.1.335">anthropics/claude-code v2.1.335</a></h3>
+<p>Claude Code 2.1.335 adds a command, claude mcp add --web, that adds a remote MCP server as a claude.ai connector on paid plans. MCP, short for Model Context Protocol, is a standard way to plug an outside tool or data source into an AI assistant, and a remote server is one hosted online rather than on your own machine. It is one command instead of a manual setup, and the release also adds Tab completion for several commands.</p>
+<div class="item-block example"><p class="block-label">Real-world example</p>
+<p>A small bakery owner keeps orders in an online tool that offers a remote MCP server. With one command they could connect it as a connector and then ask Claude about this week&#39;s pending orders.</p></div>
+<div class="item-block use"><p class="block-label">How you could use it</p>
+<p>If you build or use a hosted MCP server, you can now connect it from the terminal in one step. You could write a short setup note for your project that uses this command, so teammates on paid plans get the same connector without clicking through settings. Try pressing Tab while typing commands to see what completes.</p></div></li>
+<li><h3><a href="https://github.com/openai/codex/releases/tag/rust-v0.174.0">openai/codex 0.174.0</a></h3>
+<p>Codex 0.174.0 lets you start or resume Cloud chats straight from the terminal. Cloud chats are coding sessions that run on OpenAI&#39;s servers instead of your laptop. You can also see your local tasks and connected Cloud tasks together in one list in the Agent Command Center, so it is easier to keep track of work running in both places.</p>
+<div class="item-block example"><p class="block-label">Real-world example</p>
+<p>A freelancer could start a long refactor as a Cloud chat before leaving a café, then reopen the same chat from their home terminal that evening and pick up where it left off.</p></div>
+<div class="item-block use"><p class="block-label">How you could use it</p>
+<p>If you split work between local runs and cloud runs, you can now manage both from one terminal and one task list. You could hand long or slow jobs to the cloud and keep quick edits local, checking on everything in the Agent Command Center instead of switching between a browser and a shell.</p></div></li>
+</ol>
+</section>
+<section class="worth">
+<h2>Worth knowing</h2>
+<ol class="items">
+<li><h3><a href="https://openai.com/index/bringing-dots-to-more-people-in-chatgpt">Bringing dots to more people in ChatGPT</a></h3>
+<p>OpenAI made dots available to ChatGPT Plus users worldwide. Dots is a proactive assistant, meaning it can take on tasks across your apps without being asked step by step. Many builders&#39; users already pay for Plus, so its abilities set what people now expect from an assistant.</p>
+<div class="item-block example"><p class="block-label">Real-world example</p>
+<p>A parent planning a busy week could use a proactive assistant like this to handle small tasks across their apps, instead of opening each app and asking one question at a time.</p></div>
+<div class="item-block use"><p class="block-label">How you could use it</p>
+<p>If you build an assistant-style app, it is worth trying dots yourself to see what users will compare you to. You could look for gaps it leaves in your niche, such as a specific trade or workflow, and build something narrower and better there.</p></div></li>
+</ol>
+</section>
+<aside class="technique">
+<p class="kicker">Technique of the day</p>
+<h2>Hooks</h2>
+<p>Hooks let Claude Code run your own command automatically at set moments, such as right after it edits a file or before it runs a tool. You decide the trigger and the command once in a settings file, and they run every time. That way, rules you care about, like formatting code or blocking edits to certain files, get applied every time instead of relying on you to remember. Hooks are ordinary shell commands, so anything you can run in a terminal can become a hook.</p>
+<p class="try-label">Try it</p>
+<pre><code>Add this to your project&#39;s .claude/settings.json so code is auto-formatted after every edit (swap in your own formatter):
+{&quot;hooks&quot;:{&quot;PostToolUse&quot;:[{&quot;matcher&quot;:&quot;Edit|Write&quot;,
+  &quot;hooks&quot;:[{&quot;type&quot;:&quot;command&quot;,&quot;command&quot;:&quot;npx prettier --write .&quot;}]}]}}
+Then ask Claude to make a small change and check the file was formatted.</code></pre>
+</aside>
+</article>
+<nav class="back"><a href="../index.html">← All posts</a></nav>
+</main>
+<footer class="site">
+<p>Written by <a href="https://x.com/0xGug" rel="me">Gug</a> · <a href="https://x.com/0xGug" rel="me">@0xGug on X</a></p><p>A notebook from <a href="https://sliceanalytics.xyz/">Slice Analytics</a> · <a href="../feed.xml">RSS</a> · © 2026</p>
+</footer>
+</body>
+</html>

@@ -6,7 +6,14 @@
 <description>What shipped in AI today, plus one technique to try.</description>
 <language>en</language>
 <atom:link href="https://ai.sliceanalytics.xyz/feed.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Thu, 03 Dec 2026 07:00:00 +0000</lastBuildDate>
+<lastBuildDate>Fri, 04 Dec 2026 07:00:00 +0000</lastBuildDate>
+<item>
+<title>Easier remote tools in Claude Code, and Codex cloud chats from the terminal</title>
+<link>https://ai.sliceanalytics.xyz/posts/2026-12-04.html</link>
+<guid isPermaLink="true">https://ai.sliceanalytics.xyz/posts/2026-12-04.html</guid>
+<pubDate>Fri, 04 Dec 2026 07:00:00 +0000</pubDate>
+<description>Two small tool updates that change how you wire up and run your coding agents, plus a look at hooks.</description>
+</item>
 <item>
 <title>Remote tools in Claude Code, a 1M-context model, and keeping long chats tidy</title>
 <link>https://ai.sliceanalytics.xyz/posts/2026-12-03.html</link>
