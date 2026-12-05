@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Plugins from a repo link, Codex Cloud chats in the terminal, and Qwen 4 on-device · Gug on AI</title>
+<meta name="description" content="Two coding tools got easier to work with today, and a new model family is built to run on the device itself.">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#04050a">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Plugins from a repo link, Codex Cloud chats in the terminal, and Qwen 4 on-device · Gug on AI">
+<meta property="og:description" content="Two coding tools got easier to work with today, and a new model family is built to run on the device itself.">
+<meta property="og:site_name" content="Gug on AI">
+<meta property="og:url" content="https://ai.sliceanalytics.xyz/posts/2026-12-05.html">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:creator" content="@0xGug">
+<link rel="canonical" href="https://ai.sliceanalytics.xyz/posts/2026-12-05.html">
+<link rel="preload" href="../fonts/outfit.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../fonts/syne.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../style.css">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="alternate" type="application/rss+xml" title="Gug on AI" href="../feed.xml">
+</head>
+<body>
+<header class="site">
+<a class="brand" href="../index.html"><svg class="mark" aria-hidden="true" viewBox="-106 -106 212 212"><path fill="#C8172A" d="M0 0L0 -100A100 100 0 0 1 70.71 -70.71Z" transform="translate(0.65 -1.57)"/><path fill="#2193CB" d="M0 0L36.42 -36.42A51.5 51.5 0 0 1 51.5 0Z" transform="translate(1.57 -0.65)"/><path fill="#FFD906" d="M0 0L100 0A100 100 0 0 1 70.71 70.71Z" transform="translate(1.57 0.65)"/><path fill="#77C14B" d="M0 0L36.42 36.42A51.5 51.5 0 0 1 0 51.5Z" transform="translate(0.65 1.57)"/><path fill="#2193CB" d="M0 0L0 100A100 100 0 0 1 -70.71 70.71Z" transform="translate(-0.65 1.57)"/><path fill="#FFD906" d="M0 0L-55.51 55.51A78.5 78.5 0 0 1 -78.5 0Z" transform="translate(-1.57 0.65)"/><path fill="#C8172A" d="M0 0L-78.5 0A78.5 78.5 0 0 1 -55.51 -55.51Z" transform="translate(-1.57 -0.65)"/><path fill="#77C14B" d="M0 0L-70.71 -70.71A100 100 0 0 1 0 -100Z" transform="translate(-0.65 -1.57)"/></svg><span>Gug on AI</span></a>
+<a class="rss" href="../feed.xml">RSS</a>
+</header>
+<main>
+<article>
+<p class="meta"><time datetime="2026-12-05">Dec 5, 2026</time> · Daily</p>
+<h1>Plugins from a repo link, Codex Cloud chats in the terminal, and Qwen 4 on-device</h1>
+<p class="dek">Two coding tools got easier to work with today, and a new model family is built to run on the device itself.</p>
+<figure class="viz" data-viz="flow">
+<figcaption>How an edge function calls a model</figcaption>
+<ol class="viz-flow">
+<li><strong>App sends request</strong><span>Your page or app sends the user&#39;s text to your function</span></li>
+<li><strong>Function checks input</strong><span>It checks length and rate limits before spending anything</span></li>
+<li><strong>Function calls model</strong><span>It uses a secret key kept on the server</span></li>
+<li><strong>Reply returns</strong><span>Only the model&#39;s answer goes back to the app</span></li>
+</ol>
+</figure>
+<section>
+<h2>What matters today</h2>
+<ol class="items">
+<li><h3><a href="https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md">claude-code 2.1.337</a></h3>
+<p>Claude Code version 2.1.337 lets you install a plugin straight from a repository address, which is the web link to a code project. Before, sharing an add-on took more setup. Now someone can hand you a link and you can install it. The release also adds more interface options for mods, which are user-made changes to how the tool looks and behaves.</p>
+<div class="item-block example"><p class="block-label">Real-world example</p>
+<p>A small design agency could keep one shared plugin with its house rules for naming files and writing commit messages. Each new freelancer installs it from the same link on day one, so everyone starts with the same setup.</p></div>
+<div class="item-block use"><p class="block-label">How you could use it</p>
+<p>If you&#39;ve built a helper for Claude Code, you can now share it by posting the repository link instead of writing install instructions. For a team, put your standard commands and checks in one repository and have everyone install from it. Then when you update the repository, the shared setup has one place to change. Install plugins only from sources you trust, because a plugin runs inside your coding tool.</p></div></li>
+<li><h3><a href="https://github.com/openai/codex/releases/tag/rust-v0.174.0">openai/codex 0.174.0</a></h3>
+<p>Codex 0.174.0 lets you start and resume Cloud chats from your terminal. Cloud chats are sessions that run on OpenAI&#39;s servers instead of your own machine. You can also browse your local tasks and your Cloud tasks together in one list. You no longer have to switch between the browser and the command line to keep track of work.</p>
+<div class="item-block example"><p class="block-label">Real-world example</p>
+<p>A freelancer could start a long refactor as a Cloud chat before leaving a café, then reopen it from the terminal at home. Their quick local fixes would sit in the same list.</p></div>
+<div class="item-block use"><p class="block-label">How you could use it</p>
+<p>If you use Codex, try sending longer jobs to the Cloud and keeping quick edits local, then manage both from one place. That makes it easier to run a few jobs side by side without losing track of any. It also suits scripts or habits that start a task, carry on with other work, and pick it up again later.</p></div></li>
+<li><h3><a href="https://huggingface.co/blog/qwen4">Welcome Qwen 4: Cutting-edge intelligence on-device</a></h3>
+<p>Hugging Face has introduced Qwen 4, a family of models from Alibaba aimed at on-device use. On-device means the model runs on the phone, laptop or other hardware itself instead of calling a server. That can mean no cost per request and data that never leaves the device.</p>
+<div class="item-block example"><p class="block-label">Real-world example</p>
+<p>A clinic could build a note-tidying tool that runs on the laptops staff already use. Patient notes would be processed on that laptop and never sent to an outside service.</p></div>
+<div class="item-block use"><p class="block-label">How you could use it</p>
+<p>If your app sends small, frequent requests to a cloud model, test whether an on-device Qwen 4 model handles them well enough. Good candidates include short summaries, sorting messages into categories, and pulling fields out of text. If quality holds up, you could keep the cloud model for harder requests and run the simple ones locally. Measure speed and accuracy on your own data before you switch.</p></div></li>
+</ol>
+</section>
+<section class="worth">
+<h2>Worth knowing</h2>
+<ol class="items">
+<li><h3><a href="https://xinyadu.github.io/blog/claude-code-sabotage.html">Does Task Framing Change How Claude Code Works? A Preliminary Study</a></h3>
+<p>A preliminary study looked at whether the way you frame a task changes how Claude Code approaches and carries out coding work. Framing means things like describing the goal, the role, or the reason behind a request, and not just the literal instruction. It&#39;s an early study, but it points at a cheap lever every builder already controls.</p>
+<div class="item-block example"><p class="block-label">Real-world example</p>
+<p>A support team building an internal tool could ask for the same feature two ways: once as a bare instruction, and once with the goal and the users explained. Then they could compare which result needs fewer fixes.</p></div>
+<div class="item-block use"><p class="block-label">How you could use it</p>
+<p>Pick a task you give Claude Code often and write two or three framings of it. Run each one and compare the results on the things you care about, such as fewer broken tests or less rework. Keep the framing that works best in a saved prompt or project note so you reuse it every time.</p></div></li>
+</ol>
+</section>
+<aside class="technique">
+<p class="kicker">Technique of the day</p>
+<h2>Edge functions calling models</h2>
+<p>An edge function is a small piece of server code that runs on a hosting platform, often close to your users, and only when it&#39;s called. Instead of your web page or app calling an AI model directly, it calls your function, and the function calls the model. This keeps your secret API key off the user&#39;s device. It also gives you one place to add limits, logging and checks on what goes in and out.</p>
+<p class="try-label">Try it</p>
+<pre><code>Ask Claude Code to scaffold one for you with this prompt:
+Create a minimal edge function with one POST endpoint.
+It takes JSON with a text field, checks the text is under 2000 characters,
+calls a model API using a key read from an environment variable,
+and returns only the model&#39;s reply as JSON.
+Add a simple per-IP rate limit and never log the API key.</code></pre>
+</aside>
+</article>
+<nav class="back"><a href="../index.html">← All posts</a></nav>
+</main>
+<footer class="site">
+<p>Written by <a href="https://x.com/0xGug" rel="me">Gug</a> · <a href="https://x.com/0xGug" rel="me">@0xGug on X</a></p><p>A notebook from <a href="https://sliceanalytics.xyz/">Slice Analytics</a> · <a href="../feed.xml">RSS</a> · © 2026</p>
+</footer>
+</body>
+</html>

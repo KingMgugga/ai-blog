@@ -6,7 +6,14 @@
 <description>What shipped in AI today, plus one technique to try.</description>
 <language>en</language>
 <atom:link href="https://ai.sliceanalytics.xyz/feed.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Fri, 04 Dec 2026 07:00:00 +0000</lastBuildDate>
+<lastBuildDate>Sat, 05 Dec 2026 07:00:00 +0000</lastBuildDate>
+<item>
+<title>Plugins from a repo link, Codex Cloud chats in the terminal, and Qwen 4 on-device</title>
+<link>https://ai.sliceanalytics.xyz/posts/2026-12-05.html</link>
+<guid isPermaLink="true">https://ai.sliceanalytics.xyz/posts/2026-12-05.html</guid>
+<pubDate>Sat, 05 Dec 2026 07:00:00 +0000</pubDate>
+<description>Two coding tools got easier to work with today, and a new model family is built to run on the device itself.</description>
+</item>
 <item>
 <title>Easier remote tools in Claude Code, and Codex cloud chats from the terminal</title>
 <link>https://ai.sliceanalytics.xyz/posts/2026-12-04.html</link>
