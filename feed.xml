@@ -6,7 +6,14 @@
 <description>What shipped in AI today, plus one technique to try.</description>
 <language>en</language>
 <atom:link href="https://ai.sliceanalytics.xyz/feed.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Sat, 05 Dec 2026 07:00:00 +0000</lastBuildDate>
+<lastBuildDate>Sun, 06 Dec 2026 07:00:00 +0000</lastBuildDate>
+<item>
+<title>Plugins from git, file tools for agents, and a coding agent for big codebases</title>
+<link>https://ai.sliceanalytics.xyz/posts/2026-12-06.html</link>
+<guid isPermaLink="true">https://ai.sliceanalytics.xyz/posts/2026-12-06.html</guid>
+<pubDate>Sun, 06 Dec 2026 07:00:00 +0000</pubDate>
+<description>A quieter day for builders, but three releases make it easier to install, extend and point coding agents at real projects.</description>
+</item>
 <item>
 <title>Plugins from a repo link, Codex Cloud chats in the terminal, and Qwen 4 on-device</title>
 <link>https://ai.sliceanalytics.xyz/posts/2026-12-05.html</link>
