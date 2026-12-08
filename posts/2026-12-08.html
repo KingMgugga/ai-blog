@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Haiku 5.5 reaches more clouds, and an easy way to try another coding tool · Gug on AI</title>
+<meta name="description" content="Claude Code adds its small, fast model on three big cloud platforms, and T3 Code makes it simpler to add your own model providers.">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#04050a">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Haiku 5.5 reaches more clouds, and an easy way to try another coding tool · Gug on AI">
+<meta property="og:description" content="Claude Code adds its small, fast model on three big cloud platforms, and T3 Code makes it simpler to add your own model providers.">
+<meta property="og:site_name" content="Gug on AI">
+<meta property="og:url" content="https://ai.sliceanalytics.xyz/posts/2026-12-08.html">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:creator" content="@0xGug">
+<link rel="canonical" href="https://ai.sliceanalytics.xyz/posts/2026-12-08.html">
+<link rel="preload" href="../fonts/outfit.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../fonts/syne.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../style.css">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="alternate" type="application/rss+xml" title="Gug on AI" href="../feed.xml">
+</head>
+<body>
+<header class="site">
+<a class="brand" href="../index.html"><svg class="mark" aria-hidden="true" viewBox="-106 -106 212 212"><path fill="#C8172A" d="M0 0L0 -100A100 100 0 0 1 70.71 -70.71Z" transform="translate(0.65 -1.57)"/><path fill="#2193CB" d="M0 0L36.42 -36.42A51.5 51.5 0 0 1 51.5 0Z" transform="translate(1.57 -0.65)"/><path fill="#FFD906" d="M0 0L100 0A100 100 0 0 1 70.71 70.71Z" transform="translate(1.57 0.65)"/><path fill="#77C14B" d="M0 0L36.42 36.42A51.5 51.5 0 0 1 0 51.5Z" transform="translate(0.65 1.57)"/><path fill="#2193CB" d="M0 0L0 100A100 100 0 0 1 -70.71 70.71Z" transform="translate(-0.65 1.57)"/><path fill="#FFD906" d="M0 0L-55.51 55.51A78.5 78.5 0 0 1 -78.5 0Z" transform="translate(-1.57 0.65)"/><path fill="#C8172A" d="M0 0L-78.5 0A78.5 78.5 0 0 1 -55.51 -55.51Z" transform="translate(-1.57 -0.65)"/><path fill="#77C14B" d="M0 0L-70.71 -70.71A100 100 0 0 1 0 -100Z" transform="translate(-0.65 -1.57)"/></svg><span>Gug on AI</span></a>
+<a class="rss" href="../feed.xml">RSS</a>
+</header>
+<main>
+<article>
+<p class="meta"><time datetime="2026-12-08">Dec 8, 2026</time> · Daily</p>
+<h1>Haiku 5.5 reaches more clouds, and an easy way to try another coding tool</h1>
+<p class="dek">Claude Code adds its small, fast model on three big cloud platforms, and T3 Code makes it simpler to add your own model providers.</p>
+
+<section>
+<h2>What matters today</h2>
+<ol class="items">
+<li><h3><a href="https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md">claude-code 2.1.339</a></h3>
+<p>Claude Code version 2.1.339 adds Haiku 5.5, Anthropic&#39;s smaller and quicker model, on Amazon Bedrock, Google Vertex and Microsoft Foundry. Those are the cloud platforms where many companies already pay for AI. The update also adds prompts when you switch accounts, and brings Remote Control, /background and /fork into Code Mode. If your company only lets you use AI through one of those clouds, you can now use Haiku 5.5 there inside Claude Code.</p>
+<div class="item-block example"><p class="block-label">Real-world example</p>
+<p>A small accounting firm that runs everything through Google Cloud could point Claude Code at Vertex and use Haiku 5.5 for quick jobs, like renaming fields across a reporting script or drafting test cases, without opening a separate Anthropic account.</p></div>
+<div class="item-block use"><p class="block-label">How you could use it</p>
+<p>If you reach Claude through Bedrock, Vertex or Foundry, try Haiku 5.5 for routine, high-volume coding tasks and keep the larger models for harder problems. Read the release notes for /background and /fork in Code Mode before you depend on them. The names suggest running work in the background and branching a session, but check exactly how they behave in your setup. If you switch between a work account and a personal account, the new prompts can help stop a task from running on the wrong one.</p></div></li>
+<li><h3><a href="https://github.com/pingdotgg/t3code/releases/tag/v0.1.16-nightly.20261208.5905">pingdotgg/t3code T3 Code Nightly 0.1.16-nightly.20261208.5905 (60e30d5237a6)</a></h3>
+<p>T3 Code is a coding app built around AI chat. Its latest nightly build, meaning an early test version released daily, lets you add model providers directly from the model picker in the chat. It also adds thread groups in beta, which group your conversations across projects and machines. That lowers the effort of trying a different model without changing your whole setup.</p>
+<div class="item-block example"><p class="block-label">Real-world example</p>
+<p>A freelance developer working on three client sites from a laptop and a desktop could group the chat threads for each client, then switch one thread to a different model provider to compare answers on a tricky bug.</p></div>
+<div class="item-block use"><p class="block-label">How you could use it</p>
+<p>If you have been meaning to compare models on your real code, this is a cheap way to do it. Nightly builds can be unstable, so try it on a side project or a copy of your code first. Keep a short list of the same three or four tasks and run them through each provider, so you are comparing like with like.</p></div></li>
+</ol>
+</section>
+
+<aside class="technique">
+<p class="kicker">Technique of the day</p>
+<h2>New provider or tool</h2>
+<p>Today&#39;s technique is simply trying a new model provider or agent tool. An agent CLI is a command-line program that lets an AI read and edit your code. Every tool and model has its own strengths, and you only find them by running your own work through them. A small, fair comparison often shows that a cheaper or faster option is good enough for most of your everyday tasks.</p>
+<p class="try-label">Try it</p>
+<pre><code>Pick one small, real task you did this week, like adding a form field with validation.
+Write it as one clear prompt and save it in a text file.
+Run the same prompt in your usual tool and in one new tool or model, for example Haiku 5.5 through your cloud, or a provider added in T3 Code.
+Compare three things: did it work first time, how many fixes it needed, and how long it took.</code></pre>
+</aside>
+</article>
+<nav class="back"><a href="../index.html">← All posts</a></nav>
+</main>
+<footer class="site">
+<p>Written by <a href="https://x.com/0xGug" rel="me">Gug</a> · <a href="https://x.com/0xGug" rel="me">@0xGug on X</a></p><p>A notebook from <a href="https://sliceanalytics.xyz/">Slice Analytics</a> · <a href="../feed.xml">RSS</a> · © 2026</p>
+</footer>
+</body>
+</html>

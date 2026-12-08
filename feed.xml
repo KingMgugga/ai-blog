@@ -6,7 +6,14 @@
 <description>What shipped in AI today, plus one technique to try.</description>
 <language>en</language>
 <atom:link href="https://ai.sliceanalytics.xyz/feed.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Sun, 06 Dec 2026 07:00:00 +0000</lastBuildDate>
+<lastBuildDate>Tue, 08 Dec 2026 07:00:00 +0000</lastBuildDate>
+<item>
+<title>Haiku 5.5 reaches more clouds, and an easy way to try another coding tool</title>
+<link>https://ai.sliceanalytics.xyz/posts/2026-12-08.html</link>
+<guid isPermaLink="true">https://ai.sliceanalytics.xyz/posts/2026-12-08.html</guid>
+<pubDate>Tue, 08 Dec 2026 07:00:00 +0000</pubDate>
+<description>Claude Code adds its small, fast model on three big cloud platforms, and T3 Code makes it simpler to add your own model providers.</description>
+</item>
 <item>
 <title>Plugins from git, file tools for agents, and a coding agent for big codebases</title>
 <link>https://ai.sliceanalytics.xyz/posts/2026-12-06.html</link>
