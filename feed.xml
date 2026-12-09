@@ -6,7 +6,14 @@
 <description>What shipped in AI today, plus one technique to try.</description>
 <language>en</language>
 <atom:link href="https://ai.sliceanalytics.xyz/feed.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Tue, 08 Dec 2026 07:00:00 +0000</lastBuildDate>
+<lastBuildDate>Wed, 09 Dec 2026 07:00:00 +0000</lastBuildDate>
+<item>
+<title>Scriptable Codex cloud tasks, effort controls in Claude Code, and Nano Banana 3</title>
+<link>https://ai.sliceanalytics.xyz/posts/2026-12-09.html</link>
+<guid isPermaLink="true">https://ai.sliceanalytics.xyz/posts/2026-12-09.html</guid>
+<pubDate>Wed, 09 Dec 2026 07:00:00 +0000</pubDate>
+<description>Two coding tool updates make AI agents easier to automate and manage, and Google ships a new image model with finer editing controls.</description>
+</item>
 <item>
 <title>Haiku 5.5 reaches more clouds, and an easy way to try another coding tool</title>
 <link>https://ai.sliceanalytics.xyz/posts/2026-12-08.html</link>

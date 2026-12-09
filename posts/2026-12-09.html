@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Scriptable Codex cloud tasks, effort controls in Claude Code, and Nano Banana 3 · Gug on AI</title>
+<meta name="description" content="Two coding tool updates make AI agents easier to automate and manage, and Google ships a new image model with finer editing controls.">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#04050a">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Scriptable Codex cloud tasks, effort controls in Claude Code, and Nano Banana 3 · Gug on AI">
+<meta property="og:description" content="Two coding tool updates make AI agents easier to automate and manage, and Google ships a new image model with finer editing controls.">
+<meta property="og:site_name" content="Gug on AI">
+<meta property="og:url" content="https://ai.sliceanalytics.xyz/posts/2026-12-09.html">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:creator" content="@0xGug">
+<link rel="canonical" href="https://ai.sliceanalytics.xyz/posts/2026-12-09.html">
+<link rel="preload" href="../fonts/outfit.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../fonts/syne.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../style.css">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="alternate" type="application/rss+xml" title="Gug on AI" href="../feed.xml">
+</head>
+<body>
+<header class="site">
+<a class="brand" href="../index.html"><svg class="mark" aria-hidden="true" viewBox="-106 -106 212 212"><path fill="#C8172A" d="M0 0L0 -100A100 100 0 0 1 70.71 -70.71Z" transform="translate(0.65 -1.57)"/><path fill="#2193CB" d="M0 0L36.42 -36.42A51.5 51.5 0 0 1 51.5 0Z" transform="translate(1.57 -0.65)"/><path fill="#FFD906" d="M0 0L100 0A100 100 0 0 1 70.71 70.71Z" transform="translate(1.57 0.65)"/><path fill="#77C14B" d="M0 0L36.42 36.42A51.5 51.5 0 0 1 0 51.5Z" transform="translate(0.65 1.57)"/><path fill="#2193CB" d="M0 0L0 100A100 100 0 0 1 -70.71 70.71Z" transform="translate(-0.65 1.57)"/><path fill="#FFD906" d="M0 0L-55.51 55.51A78.5 78.5 0 0 1 -78.5 0Z" transform="translate(-1.57 0.65)"/><path fill="#C8172A" d="M0 0L-78.5 0A78.5 78.5 0 0 1 -55.51 -55.51Z" transform="translate(-1.57 -0.65)"/><path fill="#77C14B" d="M0 0L-70.71 -70.71A100 100 0 0 1 0 -100Z" transform="translate(-0.65 -1.57)"/></svg><span>Gug on AI</span></a>
+<a class="rss" href="../feed.xml">RSS</a>
+</header>
+<main>
+<article>
+<p class="meta"><time datetime="2026-12-09">Dec 9, 2026</time> · Daily</p>
+<h1>Scriptable Codex cloud tasks, effort controls in Claude Code, and Nano Banana 3</h1>
+<p class="dek">Two coding tool updates make AI agents easier to automate and manage, and Google ships a new image model with finer editing controls.</p>
+<figure class="viz" data-viz="flow">
+<figcaption>Routing a task to the right model</figcaption>
+<ol class="viz-flow">
+<li><strong>Name the task</strong><span>For example: rename, summarize, debug or design</span></li>
+<li><strong>Start cheap</strong><span>Try the smallest model and lowest effort first</span></li>
+<li><strong>Check the result</strong><span>Does it pass tests or meet your bar?</span></li>
+<li><strong>Step up if needed</strong><span>Move to a stronger model or more effort only then</span></li>
+<li><strong>Save the rule</strong><span>Reuse that choice next time for this task</span></li>
+</ol>
+</figure>
+<section>
+<h2>What matters today</h2>
+<ol class="items">
+<li><h3><a href="https://github.com/openai/codex/releases/tag/rust-v0.175.0">openai/codex 0.175.0</a></h3>
+<p>Codex, OpenAI&#39;s coding agent, now has a command called &#39;codex exec --cloud&#39;. It starts a cloud task from a script and streams progress back as JSON, a structured text format other programs can easily read. The same release adds a /diff command that shows every change across your whole working copy of the project, plus a setting for how wide conversations display.</p>
+<div class="item-block example"><p class="block-label">Real-world example</p>
+<p>A two-person agency could have a nightly script send each client project to a cloud task such as &#39;update outdated dependencies and run the tests&#39;. Each morning they would read a short summary built from the JSON output, instead of starting every task by hand.</p></div>
+<div class="item-block use"><p class="block-label">How you could use it</p>
+<p>If you already launch agent tasks by hand, you could move the repetitive ones into a script or a scheduled job and send the streamed JSON into a log, a chat message or a simple dashboard. The project-wide /diff is a quick way to review everything an agent touched before you commit.</p></div></li>
+<li><h3><a href="https://github.com/anthropics/claude-code/releases/tag/v2.1.340">anthropics/claude-code v2.1.340</a></h3>
+<p>Claude Code 2.1.340 lets admins lock the effort level, meaning how hard the model thinks before it answers, so team members cannot change it. It also adds Google sign-in for organizations that use Claude through Google&#39;s Vertex AI cloud service, shows warnings when you install plugins, and adds gateway controls that require organization settings to be loaded first.</p>
+<div class="item-block example"><p class="block-label">Real-world example</p>
+<p>A small software team watching its AI bill could lock everyday sessions to a lower effort level so nobody leaves the most expensive setting on for simple edits. The new plugin warnings would also give people a moment to think before adding an unfamiliar add-on.</p></div>
+<div class="item-block use"><p class="block-label">How you could use it</p>
+<p>If you run Claude Code for a team, check whether a locked effort level fits your mix of work and your budget. Treat the plugin warnings as a cue to agree on a short list of approved plugins. Solo builders mostly gain from the safer plugin installs.</p></div></li>
+<li><h3><a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/">Nano Banana 3</a></h3>
+<p>Nano Banana 3 is Google&#39;s new model for creating and editing images. It adds style packs, which are ready-made visual looks, and precision editing controls. It is available in the Gemini app, Google Flow and DeepMind.</p>
+<div class="item-block example"><p class="block-label">Real-world example</p>
+<p>A small bakery could apply one style pack to all of its seasonal menu photos so they look consistent, then use the precise editing controls to change only the price tag in one image without redrawing the rest.</p></div>
+<div class="item-block use"><p class="block-label">How you could use it</p>
+<p>If your app or side project makes product images, thumbnails or marketing visuals, it is worth testing whether targeted edits now beat regenerating the whole picture. Start in the Gemini app to judge the quality before you build anything around it.</p></div></li>
+</ol>
+</section>
+
+<aside class="technique">
+<p class="kicker">Technique of the day</p>
+<h2>Model and effort routing</h2>
+<p>Model and effort routing means sending each task to the cheapest model and the lowest thinking effort that still gets it right. Renaming a variable or writing a commit message rarely needs your strongest model thinking at length, while a tricky bug or a design decision might. Choosing on purpose for each kind of task can cut costs and speed things up without hurting quality where it counts. Today&#39;s Claude Code update, which lets admins lock effort levels, shows that teams are starting to manage this as a setting rather than leave it to chance.</p>
+<p class="try-label">Try it</p>
+<pre><code>Pick one routine task you hand to your AI tool every week, such as writing release notes from a diff.
+Run it once on your usual model and effort level, then once on a smaller model or a lower effort setting.
+Compare the two results side by side.
+If the cheaper run is good enough, make it your default for that task and write the rule down.</code></pre>
+</aside>
+</article>
+<nav class="back"><a href="../index.html">← All posts</a></nav>
+</main>
+<footer class="site">
+<p>Written by <a href="https://x.com/0xGug" rel="me">Gug</a> · <a href="https://x.com/0xGug" rel="me">@0xGug on X</a></p><p>A notebook from <a href="https://sliceanalytics.xyz/">Slice Analytics</a> · <a href="../feed.xml">RSS</a> · © 2026</p>
+</footer>
+</body>
+</html>
