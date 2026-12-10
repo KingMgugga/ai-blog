@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Use Your Gemini Plan in More Coding Agents, and Script Codex Cloud Tasks · Gug on AI</title>
+<meta name="description" content="Two practical changes for builders today: a subscription you may already pay for now works in more coding tools, and Codex can be driven from scripts, plus a note on streaming replies so your app feels fast.">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#04050a">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Use Your Gemini Plan in More Coding Agents, and Script Codex Cloud Tasks · Gug on AI">
+<meta property="og:description" content="Two practical changes for builders today: a subscription you may already pay for now works in more coding tools, and Codex can be driven from scripts, plus a note on streaming replies so your app feels fast.">
+<meta property="og:site_name" content="Gug on AI">
+<meta property="og:url" content="https://ai.sliceanalytics.xyz/posts/2026-12-10.html">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:creator" content="@0xGug">
+<link rel="canonical" href="https://ai.sliceanalytics.xyz/posts/2026-12-10.html">
+<link rel="preload" href="../fonts/outfit.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../fonts/syne.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../style.css">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="alternate" type="application/rss+xml" title="Gug on AI" href="../feed.xml">
+</head>
+<body>
+<header class="site">
+<a class="brand" href="../index.html"><svg class="mark" aria-hidden="true" viewBox="-106 -106 212 212"><path fill="#C8172A" d="M0 0L0 -100A100 100 0 0 1 70.71 -70.71Z" transform="translate(0.65 -1.57)"/><path fill="#2193CB" d="M0 0L36.42 -36.42A51.5 51.5 0 0 1 51.5 0Z" transform="translate(1.57 -0.65)"/><path fill="#FFD906" d="M0 0L100 0A100 100 0 0 1 70.71 70.71Z" transform="translate(1.57 0.65)"/><path fill="#77C14B" d="M0 0L36.42 36.42A51.5 51.5 0 0 1 0 51.5Z" transform="translate(0.65 1.57)"/><path fill="#2193CB" d="M0 0L0 100A100 100 0 0 1 -70.71 70.71Z" transform="translate(-0.65 1.57)"/><path fill="#FFD906" d="M0 0L-55.51 55.51A78.5 78.5 0 0 1 -78.5 0Z" transform="translate(-1.57 0.65)"/><path fill="#C8172A" d="M0 0L-78.5 0A78.5 78.5 0 0 1 -55.51 -55.51Z" transform="translate(-1.57 -0.65)"/><path fill="#77C14B" d="M0 0L-70.71 -70.71A100 100 0 0 1 0 -100Z" transform="translate(-0.65 -1.57)"/></svg><span>Gug on AI</span></a>
+<a class="rss" href="../feed.xml">RSS</a>
+</header>
+<main>
+<article>
+<p class="meta"><time datetime="2026-12-10">Dec 10, 2026</time> · Daily</p>
+<h1>Use Your Gemini Plan in More Coding Agents, and Script Codex Cloud Tasks</h1>
+<p class="dek">Two practical changes for builders today: a subscription you may already pay for now works in more coding tools, and Codex can be driven from scripts, plus a note on streaming replies so your app feels fast.</p>
+<figure class="viz" data-viz="compare">
+<figcaption>Waiting versus streaming a reply</figcaption>
+<div class="viz-compare"><div class="left"><p class="viz-side">Without streaming</p><ul><li>Blank screen while the model writes</li><li>Whole answer appears at once</li><li>Hard to stop a bad reply early</li></ul></div><div class="right"><p class="viz-side">With streaming</p><ul><li>First words appear almost right away</li><li>Text fills in as it is written</li><li>User can stop a reply midway</li></ul></div></div>
+</figure>
+<section>
+<h2>What matters today</h2>
+<ol class="items">
+<li><h3><a href="https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/">Try your Google AI Ultra plan in eligible coding agents</a></h3>
+<p>If you pay for Google AI Ultra, you can now use that plan with Gemini 4 inside coding agents made by other companies, including Amp, OpenCode, OpenClaw and Pi. A coding agent is a tool that reads your project and writes or edits code for you. This means you can try those tools on a plan you already have, instead of setting up a separate paid account first.</p>
+<div class="item-block example"><p class="block-label">Real-world example</p>
+<p>A freelancer who builds booking sites for local gyms already pays for Google AI Ultra. They could open OpenCode on a client project and have Gemini 4 handle a small feature, with no new bill to set up.</p></div>
+<div class="item-block use"><p class="block-label">How you could use it</p>
+<p>If you already have Ultra, spend an afternoon running one real task in one or two of these agents and compare the results with your usual tool. Pick a task you know well, like adding a form or fixing a known bug, so you can judge the output fairly. Keep whichever tool fits the way you work.</p></div></li>
+<li><h3><a href="https://github.com/openai/codex/releases/tag/rust-v0.175.0">openai/codex 0.175.0</a></h3>
+<p>Codex 0.175.0 adds a command, codex exec --cloud, that starts Codex tasks in the cloud from a script. It can report its progress as JSON, a simple structured text format that other programs can read easily. The release also adds a /diff command that shows changes across your whole worktree, meaning all the files in your working copy of the project, and a setting for how wide the conversation appears.</p>
+<div class="item-block example"><p class="block-label">Real-world example</p>
+<p>A small support team could run a nightly script that asks Codex in the cloud to update the help-center code whenever product text changes. A second script could read the JSON progress messages and post a short summary to the team chat.</p></div>
+<div class="item-block use"><p class="block-label">How you could use it</p>
+<p>You could connect Codex to the tools you already use, such as a scheduled job, a button in an internal dashboard, or a step that runs after each commit. Because progress arrives as JSON, it is easy to show a live status or save a log. Start with one repetitive chore, like updating dependencies or tidying documentation, before handing Codex anything bigger.</p></div></li>
+<li><h3><a href="https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/sdk-v1.19.0">sdk-v1.19.0</a></h3>
+<p>Version 1.19.0 of Anthropic&#39;s TypeScript SDK adds async tools. An SDK is the official code library for calling Claude from your app, and a tool is a function you let Claude call, such as looking up an order. Async means the tool can wait on slow work like a database or web request without holding everything else up. The release also adds support for async tools and custom tool permission policies, which are rules for what a tool may do, in Managed Agents.</p>
+<div class="item-block example"><p class="block-label">Real-world example</p>
+<p>A clinic&#39;s scheduling assistant could give Claude a tool that checks open appointment slots in a slow booking system. With async tools, that lookup can take a moment without the rest of the app freezing.</p></div>
+<div class="item-block use"><p class="block-label">How you could use it</p>
+<p>If you build with the TypeScript SDK, upgrade and turn tools that call outside services into async tools. If you use Managed Agents, set permission policies so risky tools, like anything that sends messages or changes records, follow clear rules about what they may do. Test each tool on its own before letting the agent combine them.</p></div></li>
+</ol>
+</section>
+
+<aside class="technique">
+<p class="kicker">Technique of the day</p>
+<h2>Streaming responses</h2>
+<p>Streaming means showing the model&#39;s answer piece by piece as it is written, instead of waiting for the whole reply before showing anything. The total time stays about the same, but people see words appear within a moment, so the app feels much faster and they can stop a reply that is going the wrong way. Most AI libraries offer a streaming option that hands you small chunks of text, and your interface simply adds each chunk to the screen as it arrives.</p>
+<p class="try-label">Try it</p>
+<pre><code>In a small Node script using the Anthropic TypeScript SDK, try:
+const stream = client.messages.stream({ model: &#39;YOUR_MODEL&#39;, max_tokens: 500, messages: [{ role: &#39;user&#39;, content: &#39;Explain streaming in 3 sentences&#39; }] });
+stream.on(&#39;text&#39;, (t) =&gt; process.stdout.write(t));
+await stream.finalMessage();
+Then run the same prompt without streaming and notice how long you wait before seeing the first word.</code></pre>
+</aside>
+</article>
+<nav class="back"><a href="../index.html">← All posts</a></nav>
+</main>
+<footer class="site">
+<p>Written by <a href="https://x.com/0xGug" rel="me">Gug</a> · <a href="https://x.com/0xGug" rel="me">@0xGug on X</a></p><p>A notebook from <a href="https://sliceanalytics.xyz/">Slice Analytics</a> · <a href="../feed.xml">RSS</a> · © 2026</p>
+</footer>
+</body>
+</html>

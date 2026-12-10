@@ -6,7 +6,14 @@
 <description>What shipped in AI today, plus one technique to try.</description>
 <language>en</language>
 <atom:link href="https://ai.sliceanalytics.xyz/feed.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Wed, 09 Dec 2026 07:00:00 +0000</lastBuildDate>
+<lastBuildDate>Thu, 10 Dec 2026 07:00:00 +0000</lastBuildDate>
+<item>
+<title>Use Your Gemini Plan in More Coding Agents, and Script Codex Cloud Tasks</title>
+<link>https://ai.sliceanalytics.xyz/posts/2026-12-10.html</link>
+<guid isPermaLink="true">https://ai.sliceanalytics.xyz/posts/2026-12-10.html</guid>
+<pubDate>Thu, 10 Dec 2026 07:00:00 +0000</pubDate>
+<description>Two practical changes for builders today: a subscription you may already pay for now works in more coding tools, and Codex can be driven from scripts, plus a note on streaming replies so your app feels fast.</description>
+</item>
 <item>
 <title>Scriptable Codex cloud tasks, effort controls in Claude Code, and Nano Banana 3</title>
 <link>https://ai.sliceanalytics.xyz/posts/2026-12-09.html</link>
