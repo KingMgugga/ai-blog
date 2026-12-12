@@ -6,7 +6,14 @@
 <description>What shipped in AI today, plus one technique to try.</description>
 <language>en</language>
 <atom:link href="https://ai.sliceanalytics.xyz/feed.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Thu, 10 Dec 2026 07:00:00 +0000</lastBuildDate>
+<lastBuildDate>Sat, 12 Dec 2026 07:00:00 +0000</lastBuildDate>
+<item>
+<title>A new default model in Codex, and a security lesson from Firefox</title>
+<link>https://ai.sliceanalytics.xyz/posts/2026-12-12.html</link>
+<guid isPermaLink="true">https://ai.sliceanalytics.xyz/posts/2026-12-12.html</guid>
+<pubDate>Sat, 12 Dec 2026 07:00:00 +0000</pubDate>
+<description>Codex now defaults to GPT-6.3 Astra, Mozilla shows how AI bug hunting works with human review, and Claude Code gets clearer about failures.</description>
+</item>
 <item>
 <title>Use Your Gemini Plan in More Coding Agents, and Script Codex Cloud Tasks</title>
 <link>https://ai.sliceanalytics.xyz/posts/2026-12-10.html</link>

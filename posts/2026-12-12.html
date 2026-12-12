@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>A new default model in Codex, and a security lesson from Firefox · Gug on AI</title>
+<meta name="description" content="Codex now defaults to GPT-6.3 Astra, Mozilla shows how AI bug hunting works with human review, and Claude Code gets clearer about failures.">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#04050a">
+<meta property="og:type" content="article">
+<meta property="og:title" content="A new default model in Codex, and a security lesson from Firefox · Gug on AI">
+<meta property="og:description" content="Codex now defaults to GPT-6.3 Astra, Mozilla shows how AI bug hunting works with human review, and Claude Code gets clearer about failures.">
+<meta property="og:site_name" content="Gug on AI">
+<meta property="og:url" content="https://ai.sliceanalytics.xyz/posts/2026-12-12.html">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:creator" content="@0xGug">
+<link rel="canonical" href="https://ai.sliceanalytics.xyz/posts/2026-12-12.html">
+<link rel="preload" href="../fonts/outfit.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../fonts/syne.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../style.css">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="alternate" type="application/rss+xml" title="Gug on AI" href="../feed.xml">
+</head>
+<body>
+<header class="site">
+<a class="brand" href="../index.html"><svg class="mark" aria-hidden="true" viewBox="-106 -106 212 212"><path fill="#C8172A" d="M0 0L0 -100A100 100 0 0 1 70.71 -70.71Z" transform="translate(0.65 -1.57)"/><path fill="#2193CB" d="M0 0L36.42 -36.42A51.5 51.5 0 0 1 51.5 0Z" transform="translate(1.57 -0.65)"/><path fill="#FFD906" d="M0 0L100 0A100 100 0 0 1 70.71 70.71Z" transform="translate(1.57 0.65)"/><path fill="#77C14B" d="M0 0L36.42 36.42A51.5 51.5 0 0 1 0 51.5Z" transform="translate(0.65 1.57)"/><path fill="#2193CB" d="M0 0L0 100A100 100 0 0 1 -70.71 70.71Z" transform="translate(-0.65 1.57)"/><path fill="#FFD906" d="M0 0L-55.51 55.51A78.5 78.5 0 0 1 -78.5 0Z" transform="translate(-1.57 0.65)"/><path fill="#C8172A" d="M0 0L-78.5 0A78.5 78.5 0 0 1 -55.51 -55.51Z" transform="translate(-1.57 -0.65)"/><path fill="#77C14B" d="M0 0L-70.71 -70.71A100 100 0 0 1 0 -100Z" transform="translate(-0.65 -1.57)"/></svg><span>Gug on AI</span></a>
+<a class="rss" href="../feed.xml">RSS</a>
+</header>
+<main>
+<article>
+<p class="meta"><time datetime="2026-12-12">Dec 12, 2026</time> · Daily</p>
+<h1>A new default model in Codex, and a security lesson from Firefox</h1>
+<p class="dek">Codex now defaults to GPT-6.3 Astra, Mozilla shows how AI bug hunting works with human review, and Claude Code gets clearer about failures.</p>
+<figure class="viz" data-viz="flow">
+<figcaption>From repeated prompt to shared plugin</figcaption>
+<ol class="viz-flow">
+<li><strong>Spot a repeat</strong><span>Find instructions you keep copying between projects</span></li>
+<li><strong>Write one skill</strong><span>Put those instructions in a skill file</span></li>
+<li><strong>Add a manifest</strong><span>A small file gives the plugin its name and description</span></li>
+<li><strong>Test locally</strong><span>Load it in a practice project and fix rough edges</span></li>
+<li><strong>Share it</strong><span>Others install the whole bundle instead of copying files</span></li>
+</ol>
+</figure>
+<section>
+<h2>What matters today</h2>
+<ol class="items">
+<li><h3><a href="https://github.com/openai/codex/releases/tag/rust-v0.177.3">openai/codex 0.177.3</a></h3>
+<p>Codex, OpenAI&#39;s coding agent, now uses the newly released GPT-6.3 Astra as the default in its built-in list of models. The release also lists the model as available on Amazon Bedrock and Google Vertex AI, two cloud services that let you use AI models through an existing Amazon or Google account. A new default matters because the same prompt can give you different results after an update, even if you changed nothing yourself.</p>
+<div class="item-block example"><p class="block-label">Real-world example</p>
+<p>A freelancer who uses Codex to maintain booking sites for several hair salons could update and find that it handles a familiar request differently. Trying it on one low-risk site first would show whether the new model suits the work.</p></div>
+<div class="item-block use"><p class="block-label">How you could use it</p>
+<ol class="steps">
+<li>Pick three small coding tasks you have already finished and know the right answer to.</li>
+<li>Note which model you use now, then update Codex.</li>
+<li>Run the same tasks on GPT-6.3 Astra in a separate copy of the code.</li>
+<li>Compare the correctness, the size of the changes and how much fixing you had to do.</li>
+<li>Keep the new default if it does better, or choose your previous model if it is still offered.</li>
+</ol></div></li>
+<li><h3><a href="https://openai.com/business/customer-stories/mozilla-firefox-security">How Mozilla used GPT-6 Cyber to find 146 Firefox bugs</a></h3>
+<p>Mozilla reports finding 146 bugs in its Firefox browser in about three weeks of testing with GPT-6 Cyber, an OpenAI model. Engineers assessed the findings and reviewed the fixes, so people still made the decisions. This is a customer story published by OpenAI, so treat it as a promising example rather than an independent test.</p>
+<div class="item-block example"><p class="block-label">Real-world example</p>
+<p>A small clinic with an online appointment form could have an AI tool look for ways one patient might see another patient&#39;s details. A developer would then confirm each suspected problem on a test copy before changing anything.</p></div>
+<div class="item-block use"><p class="block-label">How you could use it</p>
+<p>You can borrow the process with whatever coding assistant you already have, though you shouldn&#39;t expect the same results. Ask it to review one risky area at a time, such as login, file uploads or payments, and to give steps that reproduce each problem. Throw out anything you can&#39;t confirm, then review each fix and add a test so the bug doesn&#39;t come back. Only do this on code you own or have permission to test.</p></div></li>
+<li><h3><a href="https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md">claude-code 2.1.346</a></h3>
+<p>Claude Code 2.1.346 now shows an error status when a turn fails, meaning one round of it working on your request. It also adds warnings when you uninstall a plugin, which is an add-on bundle, and a macOS option for creating code repositories inside the sandbox, the restricted area that limits what it can touch. Teams that monitor their tools also get more detail through OpenTelemetry, a common standard for recording what software is doing.</p>
+<div class="item-block example"><p class="block-label">Real-world example</p>
+<p>A warehouse&#39;s only developer could ask Claude Code to update a stock report and then step away. If the turn fails, the error status makes it easier to see that the job needs another look.</p></div>
+<div class="item-block use"><p class="block-label">How you could use it</p>
+<p>Update if you often leave Claude Code working while you do something else, and check for an error status before you build on the result. If you share plugins with a team, read the new uninstall warning before removing one. If you already collect OpenTelemetry data, see whether the extra detail helps you find where work goes wrong.</p></div></li>
+</ol>
+</section>
+
+<aside class="technique">
+<p class="kicker">Technique of the day</p>
+<h2>Plugin authoring</h2>
+<p>A plugin is a folder that bundles your Claude Code customizations so they can be installed together. It can hold skills, which are written instructions for a particular job, along with things like specialized helper agents and hooks, which are actions that run automatically at set moments. It&#39;s worth making one when you keep copying the same setup between projects or want to share it with someone else. Start with a single skill you already find useful, and add more only when you need it.</p>
+<p class="try-label">Try it</p>
+<pre><code>Paste this into Claude Code in an empty folder:
+Create a small Claude Code plugin called release-notes.
+Include a plugin manifest and one skill.
+The skill should read recent git commits and draft
+release notes in plain words for non-technical users.
+It must not change any files or publish anything.
+Then explain how to test the plugin locally.</code></pre>
+</aside>
+</article>
+<nav class="back"><a href="../index.html">← All posts</a></nav>
+</main>
+<footer class="site">
+<p>Written by <a href="https://x.com/0xGug" rel="me">Gug</a> · <a href="https://x.com/0xGug" rel="me">@0xGug on X</a></p><p>A notebook from <a href="https://sliceanalytics.xyz/">Slice Analytics</a> · <a href="../feed.xml">RSS</a> · © 2026</p>
+</footer>
+</body>
+</html>
