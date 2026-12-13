@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Codex switches its default model, and subagents get easier to watch · Gug on AI</title>
+<meta name="description" content="A Codex update changes which model you get by default, and two tools help you watch and polish what coding agents produce.">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#04050a">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Codex switches its default model, and subagents get easier to watch · Gug on AI">
+<meta property="og:description" content="A Codex update changes which model you get by default, and two tools help you watch and polish what coding agents produce.">
+<meta property="og:site_name" content="Gug on AI">
+<meta property="og:url" content="https://ai.sliceanalytics.xyz/posts/2026-12-13.html">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:creator" content="@0xGug">
+<link rel="canonical" href="https://ai.sliceanalytics.xyz/posts/2026-12-13.html">
+<link rel="preload" href="../fonts/outfit.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../fonts/syne.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../style.css">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="alternate" type="application/rss+xml" title="Gug on AI" href="../feed.xml">
+</head>
+<body>
+<header class="site">
+<a class="brand" href="../index.html"><svg class="mark" aria-hidden="true" viewBox="-106 -106 212 212"><path fill="#C8172A" d="M0 0L0 -100A100 100 0 0 1 70.71 -70.71Z" transform="translate(0.65 -1.57)"/><path fill="#2193CB" d="M0 0L36.42 -36.42A51.5 51.5 0 0 1 51.5 0Z" transform="translate(1.57 -0.65)"/><path fill="#FFD906" d="M0 0L100 0A100 100 0 0 1 70.71 70.71Z" transform="translate(1.57 0.65)"/><path fill="#77C14B" d="M0 0L36.42 36.42A51.5 51.5 0 0 1 0 51.5Z" transform="translate(0.65 1.57)"/><path fill="#2193CB" d="M0 0L0 100A100 100 0 0 1 -70.71 70.71Z" transform="translate(-0.65 1.57)"/><path fill="#FFD906" d="M0 0L-55.51 55.51A78.5 78.5 0 0 1 -78.5 0Z" transform="translate(-1.57 0.65)"/><path fill="#C8172A" d="M0 0L-78.5 0A78.5 78.5 0 0 1 -55.51 -55.51Z" transform="translate(-1.57 -0.65)"/><path fill="#77C14B" d="M0 0L-70.71 -70.71A100 100 0 0 1 0 -100Z" transform="translate(-0.65 -1.57)"/></svg><span>Gug on AI</span></a>
+<a class="rss" href="../feed.xml">RSS</a>
+</header>
+<main>
+<article>
+<p class="meta"><time datetime="2026-12-13">Dec 13, 2026</time> · Daily</p>
+<h1>Codex switches its default model, and subagents get easier to watch</h1>
+<p class="dek">A Codex update changes which model you get by default, and two tools help you watch and polish what coding agents produce.</p>
+<figure class="viz" data-viz="flow">
+<figcaption>How a subagent handles a job</figcaption>
+<ol class="viz-flow">
+<li><strong>You ask</strong><span>You give the main agent a goal</span></li>
+<li><strong>Main agent delegates</strong><span>It hands one focused job to a helper</span></li>
+<li><strong>Subagent works</strong><span>It reads and searches in its own separate context</span></li>
+<li><strong>Result returns</strong><span>The main agent gets the findings and carries on</span></li>
+</ol>
+</figure>
+<section>
+<h2>What matters today</h2>
+<ol class="items">
+<li><h3><a href="https://github.com/openai/codex/releases/tag/rust-v0.177.3">openai/codex 0.177.3</a></h3>
+<p>Codex, OpenAI&#39;s coding agent, now uses GPT-6.3 Astra as the default model in its built-in model list. If you never picked a model yourself, updating could change which one does your work. The release also lists the model as available through Amazon Bedrock and Google Vertex AI, the services Amazon and Google offer for running AI models inside their clouds.</p>
+<div class="item-block example"><p class="block-label">Real-world example</p>
+<p>A freelancer uses Codex to maintain a booking site for a hair salon and has never touched the model setting. After updating, the same request could come back with a different style of code, so they try it on a small fix before trusting it with the payment page.</p></div>
+<div class="item-block use"><p class="block-label">How you could use it</p>
+<p>After you update, check which model your session is using. Run two or three tasks you already know the right answer to, then compare the results and the usage. If your work depends on consistent behavior, set the model explicitly instead of relying on the default. If your company already buys through Amazon or Google, check whether using the model there suits your setup better.</p></div></li>
+<li><h3><a href="https://github.com/pingdotgg/t3code/releases/tag/v0.1.16">pingdotgg/t3code T3 Code v0.1.16</a></h3>
+<p>T3 Code, an app for working with coding agents, now has a panel for inspecting subagents, the helpers a main agent hands smaller jobs to. It also lets you open a conversation thread in its own window, and adds a beta (early test) version of thread groups. Together these make it easier to follow several pieces of work at once.</p>
+<div class="item-block example"><p class="block-label">Real-world example</p>
+<p>Someone building a volunteer sign-up app for a food bank could have one thread on the form and another on reminder emails, each in its own window. If a helper comes back with an odd answer, they could open the panel and look into it.</p></div>
+<div class="item-block use"><p class="block-label">How you could use it</p>
+<p>If you often run several agent tasks side by side, try this on a low-risk project first. Give each thread one clear job and put the ones you check most in their own windows. When a result looks wrong, inspect the subagent before asking for a redo, because the cause may be a vague instruction you can fix. Thread groups are still in beta, so don&#39;t build your whole routine around them yet.</p></div></li>
+<li><h3><a href="https://no-slop-ui.dev/">Show HN: No Slop UI</a></h3>
+<p>No Slop UI is a skill, meaning a reusable set of instructions you give a coding agent, aimed at improving the screens it designs. Its author shows before-and-after examples. It&#39;s worth a look if the apps you build with AI work well but all look alike.</p>
+<div class="item-block example"><p class="block-label">Real-world example</p>
+<p>A small pottery studio has a class booking page that works but looks like a generic template. The owner could ask an agent to redo that one page with the skill and compare the two versions side by side.</p></div>
+<div class="item-block use"><p class="block-label">How you could use it</p>
+<ol class="steps">
+<li>Read through the skill before installing it, since it will steer what your agent does.</li>
+<li>Pick one existing screen and save a screenshot.</li>
+<li>Ask your agent to redesign only that screen using the skill.</li>
+<li>Compare both versions on a phone and a laptop.</li>
+<li>Keep the changes you like and write them down as your own short style guide.</li>
+</ol></div></li>
+</ol>
+</section>
+
+<aside class="technique">
+<p class="kicker">Technique of the day</p>
+<h2>Subagents</h2>
+<p>A subagent is a helper that your main coding agent hands one focused job to. It works in its own context, which is the text an AI can keep in view at one time, so the searching and file reading it does don&#39;t crowd your main conversation. When it finishes, it reports back with its result. This works best for jobs with a clear question and a short answer, such as finding where something happens in the code or reviewing a change.</p>
+<p class="try-label">Try it</p>
+<pre><code>Paste this into Claude Code inside one of your projects:
+
+Use a subagent to find every place this app handles errors.
+It should only read files, not change anything.
+Have it report back with:
+- a list of files, with one line on each
+- the three weakest spots and why
+Then suggest which one I should fix first.</code></pre>
+</aside>
+</article>
+<nav class="back"><a href="../index.html">← All posts</a></nav>
+</main>
+<footer class="site">
+<p>Written by <a href="https://x.com/0xGug" rel="me">Gug</a> · <a href="https://x.com/0xGug" rel="me">@0xGug on X</a></p><p>A notebook from <a href="https://sliceanalytics.xyz/">Slice Analytics</a> · <a href="../feed.xml">RSS</a> · © 2026</p>
+</footer>
+</body>
+</html>
