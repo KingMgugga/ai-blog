@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Talking to your coding agent, and handing work to another machine · Gug on AI</title>
+<meta name="description" content="Two early T3 Code updates worth a look, plus a simple way to stop repeating yourself to your AI tools.">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#04050a">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Talking to your coding agent, and handing work to another machine · Gug on AI">
+<meta property="og:description" content="Two early T3 Code updates worth a look, plus a simple way to stop repeating yourself to your AI tools.">
+<meta property="og:site_name" content="Gug on AI">
+<meta property="og:url" content="https://ai.sliceanalytics.xyz/posts/2026-12-14.html">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:creator" content="@0xGug">
+<link rel="canonical" href="https://ai.sliceanalytics.xyz/posts/2026-12-14.html">
+<link rel="preload" href="../fonts/outfit.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../fonts/syne.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../style.css">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="alternate" type="application/rss+xml" title="Gug on AI" href="../feed.xml">
+</head>
+<body>
+<header class="site">
+<a class="brand" href="../index.html"><svg class="mark" aria-hidden="true" viewBox="-106 -106 212 212"><path fill="#C8172A" d="M0 0L0 -100A100 100 0 0 1 70.71 -70.71Z" transform="translate(0.65 -1.57)"/><path fill="#2193CB" d="M0 0L36.42 -36.42A51.5 51.5 0 0 1 51.5 0Z" transform="translate(1.57 -0.65)"/><path fill="#FFD906" d="M0 0L100 0A100 100 0 0 1 70.71 70.71Z" transform="translate(1.57 0.65)"/><path fill="#77C14B" d="M0 0L36.42 36.42A51.5 51.5 0 0 1 0 51.5Z" transform="translate(0.65 1.57)"/><path fill="#2193CB" d="M0 0L0 100A100 100 0 0 1 -70.71 70.71Z" transform="translate(-0.65 1.57)"/><path fill="#FFD906" d="M0 0L-55.51 55.51A78.5 78.5 0 0 1 -78.5 0Z" transform="translate(-1.57 0.65)"/><path fill="#C8172A" d="M0 0L-78.5 0A78.5 78.5 0 0 1 -55.51 -55.51Z" transform="translate(-1.57 -0.65)"/><path fill="#77C14B" d="M0 0L-70.71 -70.71A100 100 0 0 1 0 -100Z" transform="translate(-0.65 -1.57)"/></svg><span>Gug on AI</span></a>
+<a class="rss" href="../feed.xml">RSS</a>
+</header>
+<main>
+<article>
+<p class="meta"><time datetime="2026-12-14">Dec 14, 2026</time> · Daily</p>
+<h1>Talking to your coding agent, and handing work to another machine</h1>
+<p class="dek">Two early T3 Code updates worth a look, plus a simple way to stop repeating yourself to your AI tools.</p>
+
+<section>
+<h2>What matters today</h2>
+<ol class="items">
+<li><h3><a href="https://github.com/pingdotgg/t3code/releases/tag/v0.1.17-nightly.20261214.6195">pingdotgg/t3code T3 Code Nightly 0.1.17-nightly.20261214.6195 (939a15fda5bc)</a></h3>
+<p>T3 Code, an app for working with AI coding agents, can now take microphone recordings as input to the model. The same build shows how much memory each agent is using on Macs that are running low, and puts your account usage limits in one combined view. This is a nightly build, meaning an early test version published before the stable one, so expect rough edges.</p>
+<div class="item-block example"><p class="block-label">Real-world example</p>
+<p>A freelance web designer gets off a client call with five small changes in her head. She could record herself talking through them and hand that to the agent, then check her remaining usage before starting a bigger job.</p></div>
+<div class="item-block use"><p class="block-label">How you could use it</p>
+<p>Try speaking your next bug report instead of typing it: say what you did, what you expected and what happened instead. Ask the agent to repeat the task back as a short list before it changes any code, so you catch anything it misheard. If you run several agents on a Mac with little memory, the per-agent numbers can help you decide which one to close first.</p></div></li>
+<li><h3><a href="https://github.com/pingdotgg/t3code/releases/tag/v0.1.17-nightly.20261213.6158">pingdotgg/t3code T3 Code Nightly 0.1.17-nightly.20261213.6158 (96c6ba208955)</a></h3>
+<p>Agents in T3 Code can now pass tasks to a worktree on another machine you have linked. A worktree is a separate working copy of the same project, so two jobs can run without overwriting each other&#39;s files. You no longer have to manually fetch Git refs, the pointers Git uses to track branches and versions, to make this work. This is also a nightly build.</p>
+<div class="item-block example"><p class="block-label">Real-world example</p>
+<p>Someone building a booking app for a small clinic works on a laptop and has a desktop sitting idle. The agent on the laptop could hand a slow test cleanup to the desktop while they keep working on the calendar screen.</p></div>
+<div class="item-block use"><p class="block-label">How you could use it</p>
+<p>If you have a spare computer, link it and start with one small, self-contained task, such as adding tests to a single file. Give the agent a clear finish line, like &quot;all tests pass&quot;, and review the changes before merging them. Keep tasks that touch the same files on one machine, because separate copies can still conflict when you combine them.</p></div></li>
+</ol>
+</section>
+<section class="worth">
+<h2>Worth knowing</h2>
+<ol class="items">
+<li><h3><a href="https://openai.com/index/introducing-gpt-6-3-astra/">GPT-6.3 Astra</a></h3>
+<p>GPT-6.3 Astra, a new AI model, was released recently. Artificial Analysis, an outside group, has published its own test results for it, so you have something to look at besides the release itself. General test scores still won&#39;t tell you how it handles your particular work.</p>
+<div class="item-block example"><p class="block-label">Real-world example</p>
+<p>A small online shop uses AI to sort customer emails into refunds, delivery questions and complaints. The owner could run 20 old emails through both the current model and the new one, then count which gets more right.</p></div>
+<div class="item-block use"><p class="block-label">How you could use it</p>
+<ol class="steps">
+<li>Save 10 to 20 real tasks from your app, with private details removed.</li>
+<li>Write down what a good answer looks like for each one.</li>
+<li>Run them through your current model and the new one.</li>
+<li>Compare accuracy, speed and cost side by side.</li>
+<li>Switch only if the difference matters to your users.</li>
+<li>Keep the set so you can repeat the test for the next release.</li>
+</ol></div></li>
+</ol>
+</section>
+<aside class="technique">
+<p class="kicker">Technique of the day</p>
+<h2>Memory files</h2>
+<p>An AI coding tool usually starts a new session without remembering what you worked out in the last one. A memory file fixes that: it is a plain text file in your project holding the things worth keeping, such as decisions, preferences and lessons learned. Claude Code reads a file called CLAUDE.md at the start of each session, so anything you put there carries over. Keep it short and current, because outdated notes can mislead the AI, and never store passwords or keys in it.</p>
+<p class="try-label">Try it</p>
+<pre><code>Paste this at the end of your next Claude Code session:
+
+Look back over this session. Suggest up to 5 short notes
+for CLAUDE.md that would save time next session:
+decisions we made, commands that work, mistakes to avoid.
+Skip anything obvious from reading the code, and never
+include passwords or keys. Show me the list first, and
+only add the ones I approve.</code></pre>
+</aside>
+</article>
+<nav class="back"><a href="../index.html">← All posts</a></nav>
+</main>
+<footer class="site">
+<p>Written by <a href="https://x.com/0xGug" rel="me">Gug</a> · <a href="https://x.com/0xGug" rel="me">@0xGug on X</a></p><p>A notebook from <a href="https://sliceanalytics.xyz/">Slice Analytics</a> · <a href="../feed.xml">RSS</a> · © 2026</p>
+</footer>
+</body>
+</html>
