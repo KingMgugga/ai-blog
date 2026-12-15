@@ -6,7 +6,14 @@
 <description>What shipped in AI today, plus one technique to try.</description>
 <language>en</language>
 <atom:link href="https://ai.sliceanalytics.xyz/feed.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Mon, 14 Dec 2026 07:00:00 +0000</lastBuildDate>
+<lastBuildDate>Tue, 15 Dec 2026 07:00:00 +0000</lastBuildDate>
+<item>
+<title>Testing your AI code reviewer, and training small models on your own logs</title>
+<link>https://ai.sliceanalytics.xyz/posts/2026-12-15.html</link>
+<guid isPermaLink="true">https://ai.sliceanalytics.xyz/posts/2026-12-15.html</guid>
+<pubDate>Tue, 15 Dec 2026 07:00:00 +0000</pubDate>
+<description>A Claude Code update lets you check its code reviews against old work, and an open-source tool helps you train a small model for one narrow job.</description>
+</item>
 <item>
 <title>Talking to your coding agent, and handing work to another machine</title>
 <link>https://ai.sliceanalytics.xyz/posts/2026-12-14.html</link>
@@ -139,13 +146,6 @@
 <guid isPermaLink="true">https://ai.sliceanalytics.xyz/posts/2026-11-24.html</guid>
 <pubDate>Tue, 24 Nov 2026 07:00:00 +0000</pubDate>
 <description>One deadline worth putting on your calendar now, and one claim worth testing if you run models on your own machine.</description>
-</item>
-<item>
-<title>Loop transformers, SDK deprecations, and batching cheap</title>
-<link>https://ai.sliceanalytics.xyz/posts/2026-11-23.html</link>
-<guid isPermaLink="true">https://ai.sliceanalytics.xyz/posts/2026-11-23.html</guid>
-<pubDate>Mon, 23 Nov 2026 07:00:00 +0000</pubDate>
-<description>A new coding model architecture, a dated Opus 4.5 retirement, and a reminder that non-urgent AI work should go through batch endpoints.</description>
 </item>
 </channel>
 </rss>

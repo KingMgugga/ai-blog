@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Testing your AI code reviewer, and training small models on your own logs · Gug on AI</title>
+<meta name="description" content="A Claude Code update lets you check its code reviews against old work, and an open-source tool helps you train a small model for one narrow job.">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#04050a">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Testing your AI code reviewer, and training small models on your own logs · Gug on AI">
+<meta property="og:description" content="A Claude Code update lets you check its code reviews against old work, and an open-source tool helps you train a small model for one narrow job.">
+<meta property="og:site_name" content="Gug on AI">
+<meta property="og:url" content="https://ai.sliceanalytics.xyz/posts/2026-12-15.html">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:creator" content="@0xGug">
+<link rel="canonical" href="https://ai.sliceanalytics.xyz/posts/2026-12-15.html">
+<link rel="preload" href="../fonts/outfit.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../fonts/syne.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../style.css">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="alternate" type="application/rss+xml" title="Gug on AI" href="../feed.xml">
+</head>
+<body>
+<header class="site">
+<a class="brand" href="../index.html"><svg class="mark" aria-hidden="true" viewBox="-106 -106 212 212"><path fill="#C8172A" d="M0 0L0 -100A100 100 0 0 1 70.71 -70.71Z" transform="translate(0.65 -1.57)"/><path fill="#2193CB" d="M0 0L36.42 -36.42A51.5 51.5 0 0 1 51.5 0Z" transform="translate(1.57 -0.65)"/><path fill="#FFD906" d="M0 0L100 0A100 100 0 0 1 70.71 70.71Z" transform="translate(1.57 0.65)"/><path fill="#77C14B" d="M0 0L36.42 36.42A51.5 51.5 0 0 1 0 51.5Z" transform="translate(0.65 1.57)"/><path fill="#2193CB" d="M0 0L0 100A100 100 0 0 1 -70.71 70.71Z" transform="translate(-0.65 1.57)"/><path fill="#FFD906" d="M0 0L-55.51 55.51A78.5 78.5 0 0 1 -78.5 0Z" transform="translate(-1.57 0.65)"/><path fill="#C8172A" d="M0 0L-78.5 0A78.5 78.5 0 0 1 -55.51 -55.51Z" transform="translate(-1.57 -0.65)"/><path fill="#77C14B" d="M0 0L-70.71 -70.71A100 100 0 0 1 0 -100Z" transform="translate(-0.65 -1.57)"/></svg><span>Gug on AI</span></a>
+<a class="rss" href="../feed.xml">RSS</a>
+</header>
+<main>
+<article>
+<p class="meta"><time datetime="2026-12-15">Dec 15, 2026</time> · Daily</p>
+<h1>Testing your AI code reviewer, and training small models on your own logs</h1>
+<p class="dek">A Claude Code update lets you check its code reviews against old work, and an open-source tool helps you train a small model for one narrow job.</p>
+<figure class="viz" data-viz="flow">
+<figcaption>Two tools, one project</figcaption>
+<ol class="viz-flow">
+<li><strong>Plan the change</strong><span>Describe the task once in plain words</span></li>
+<li><strong>Tool A builds</strong><span>Claude Code or Codex writes the change</span></li>
+<li><strong>Tool B reviews</strong><span>The other tool reads it and lists problems</span></li>
+<li><strong>Tool A fixes</strong><span>Send the top issues back and fix them</span></li>
+<li><strong>You merge</strong><span>Check the result yourself before shipping</span></li>
+</ol>
+</figure>
+<section>
+<h2>What matters today</h2>
+<ol class="items">
+<li><h3><a href="https://github.com/anthropics/claude-code/releases/tag/v2.1.347">anthropics/claude-code v2.1.347</a></h3>
+<p>Claude Code 2.1.347 adds a beta command, /eval-builder, that tests the built-in /code-review command on your past pull requests (the bundles of changes you proposed and merged before). It also asks you whether to allow an action that auto mode blocked, instead of just stopping, and adds a safeguard against deleting your home folder with the rm command. Together these make it easier to trust the reviewer and harder to lose files by accident.</p>
+<div class="item-block example"><p class="block-label">Real-world example</p>
+<p>A two-person web agency could run /eval-builder on last quarter&#39;s pull requests to see whether /code-review would have caught the bugs they later fixed by hand. If it misses most of them, they know to keep a human reviewer on those parts of the code.</p></div>
+<div class="item-block use"><p class="block-label">How you could use it</p>
+<p>Before you lean on automated code review, run /eval-builder against a handful of past pull requests where you know what went wrong, and see what it catches. If you use auto mode, update so blocked actions come back to you as a clear yes or no question rather than a silent stop. The home folder safeguard is a good reason to update today even if you skip everything else.</p></div></li>
+<li><h3><a href="https://github.com/gradiated/grad">Show HN: Grad – open-source post-training stack for developers</a></h3>
+<p>Grad is an open-source post-training stack. Post-training means taking an existing model and teaching it more after its original training. Grad trains small open-weight models (models whose files you can download and run yourself) on anonymized records of real requests and answers from your app, and its makers report these small models beating larger ones on narrow tasks.</p>
+<div class="item-block example"><p class="block-label">Real-world example</p>
+<p>A support team that already sends thousands of ticket-sorting requests to a big paid model could use those anonymized records to train a small model that only sorts tickets. If it really does as well on that one job, it could run more cheaply on their own hardware.</p></div>
+<div class="item-block use"><p class="block-label">How you could use it</p>
+<p>If your app sends the same narrow kind of request to a large model over and over, such as tagging, extracting fields or routing messages, that is a candidate for a small trained model. Start by saving and anonymizing those requests and answers, then try Grad on them and compare the small model&#39;s answers with the big one&#39;s on a test set you set aside. Treat the claim of beating larger models as something to check on your own task, not a promise.</p></div></li>
+</ol>
+</section>
+
+<aside class="technique">
+<p class="kicker">Technique of the day</p>
+<h2>Multi-provider fleet</h2>
+<p>A multi-provider fleet means using more than one AI coding tool on the same project, for example Claude Code and Codex in the same week. Each tool has its own blind spots, so a second one often notices what the first missed. A simple pattern is to let one tool build a change and ask the other to review it before you merge. You also keep working when one service is slow or down.</p>
+<p class="try-label">Try it</p>
+<pre><code>Build a small change with one tool, then open the other in the same folder and paste:
+Review the uncommitted changes in this repo as a skeptical senior engineer.
+List bugs, missing edge cases and anything that looks risky.
+Do not edit files. Rank issues from most to least serious.
+Then bring the list back to the first tool and ask it to fix the top three.</code></pre>
+</aside>
+</article>
+<nav class="back"><a href="../index.html">← All posts</a></nav>
+</main>
+<footer class="site">
+<p>Written by <a href="https://x.com/0xGug" rel="me">Gug</a> · <a href="https://x.com/0xGug" rel="me">@0xGug on X</a></p><p>A notebook from <a href="https://sliceanalytics.xyz/">Slice Analytics</a> · <a href="../feed.xml">RSS</a> · © 2026</p>
+</footer>
+</body>
+</html>
