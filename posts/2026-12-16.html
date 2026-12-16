@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Browser-only AI media, shared ChatGPT limits, and smarter Claude Code hooks · Gug on AI</title>
+<meta name="description" content="Three practical changes this week: generate images and music right in the browser, watch your shared ChatGPT budget, and let Claude Code hooks see what you attach.">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#04050a">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Browser-only AI media, shared ChatGPT limits, and smarter Claude Code hooks · Gug on AI">
+<meta property="og:description" content="Three practical changes this week: generate images and music right in the browser, watch your shared ChatGPT budget, and let Claude Code hooks see what you attach.">
+<meta property="og:site_name" content="Gug on AI">
+<meta property="og:url" content="https://ai.sliceanalytics.xyz/posts/2026-12-16.html">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:creator" content="@0xGug">
+<link rel="canonical" href="https://ai.sliceanalytics.xyz/posts/2026-12-16.html">
+<link rel="preload" href="../fonts/outfit.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../fonts/syne.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../style.css">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="alternate" type="application/rss+xml" title="Gug on AI" href="../feed.xml">
+</head>
+<body>
+<header class="site">
+<a class="brand" href="../index.html"><svg class="mark" aria-hidden="true" viewBox="-106 -106 212 212"><path fill="#C8172A" d="M0 0L0 -100A100 100 0 0 1 70.71 -70.71Z" transform="translate(0.65 -1.57)"/><path fill="#2193CB" d="M0 0L36.42 -36.42A51.5 51.5 0 0 1 51.5 0Z" transform="translate(1.57 -0.65)"/><path fill="#FFD906" d="M0 0L100 0A100 100 0 0 1 70.71 70.71Z" transform="translate(1.57 0.65)"/><path fill="#77C14B" d="M0 0L36.42 36.42A51.5 51.5 0 0 1 0 51.5Z" transform="translate(0.65 1.57)"/><path fill="#2193CB" d="M0 0L0 100A100 100 0 0 1 -70.71 70.71Z" transform="translate(-0.65 1.57)"/><path fill="#FFD906" d="M0 0L-55.51 55.51A78.5 78.5 0 0 1 -78.5 0Z" transform="translate(-1.57 0.65)"/><path fill="#C8172A" d="M0 0L-78.5 0A78.5 78.5 0 0 1 -55.51 -55.51Z" transform="translate(-1.57 -0.65)"/><path fill="#77C14B" d="M0 0L-70.71 -70.71A100 100 0 0 1 0 -100Z" transform="translate(-0.65 -1.57)"/></svg><span>Gug on AI</span></a>
+<a class="rss" href="../feed.xml">RSS</a>
+</header>
+<main>
+<article>
+<p class="meta"><time datetime="2026-12-16">Dec 16, 2026</time> · Daily</p>
+<h1>Browser-only AI media, shared ChatGPT limits, and smarter Claude Code hooks</h1>
+<p class="dek">Three practical changes this week: generate images and music right in the browser, watch your shared ChatGPT budget, and let Claude Code hooks see what you attach.</p>
+<figure class="viz" data-viz="flow">
+<figcaption>How retrieval keeps answers current</figcaption>
+<ol class="viz-flow">
+<li><strong>Ask a question</strong><span>You describe the task, such as using a library.</span></li>
+<li><strong>Fetch fresh docs</strong><span>The tool pulls current documentation or notes on demand.</span></li>
+<li><strong>Add to context</strong><span>Only the relevant parts go into the prompt.</span></li>
+<li><strong>Answer from sources</strong><span>The model writes based on today&#39;s facts, not memory.</span></li>
+</ol>
+</figure>
+<section>
+<h2>What matters today</h2>
+<ol class="items">
+<li><h3><a href="https://huggingface.co/blog/diffusersjs">Introducing Diffusers.js: local image, video and music generation in your browser</a></h3>
+<p>Hugging Face released Diffusers.js, a library for generating images, video and music locally inside a web browser. Locally means the work runs on the user&#39;s own computer. Nothing is sent to a server, so you don&#39;t pay for hosting and the user&#39;s prompts stay private.</p>
+<div class="item-block example"><p class="block-label">Real-world example</p>
+<p>A small bakery could put a simple page on its site where customers type a cake idea and see a quick sample picture of it. Because it runs in the browser, the bakery never pays per image.</p></div>
+<div class="item-block use"><p class="block-label">How you could use it</p>
+<p>You could add image or music generation to a web app without running your own servers or paying for an image service. This suits privacy-sensitive tools, offline-friendly demos, or hobby projects where server costs would sink the idea. Test it on modest laptops first, since the user&#39;s own hardware does all the work.</p></div></li>
+<li><h3><a href="https://help.openai.com/en/articles/6825453-chatgpt-release-notes">ChatGPT: Chat, Work and Codex now share usage limits</a></h3>
+<p>ChatGPT&#39;s Chat, Work and Codex now draw from one shared usage limit instead of separate ones. A long Codex coding session can now use up the allowance you were counting on for everyday chatting, and the reverse is also true.</p>
+<div class="item-block example"><p class="block-label">Real-world example</p>
+<p>A freelancer could spend the morning having Codex refactor a client&#39;s app. By afternoon they might find they have little room left to draft proposals in ChatGPT.</p></div>
+<div class="item-block use"><p class="block-label">How you could use it</p>
+<p>If you lean on Codex for big coding jobs, plan those runs knowing they share a budget with everything else you do in ChatGPT. You could save heavy automated runs for times when you don&#39;t need chat. If you hit the cap often, you could also split routine questions off to another tool.</p></div></li>
+<li><h3><a href="https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md">claude-code 2.1.348</a></h3>
+<p>Claude Code 2.1.348 now passes prompt attachments to UserPromptSubmit hooks. Hooks are small scripts you set up to run automatically, and this one runs each time you send a prompt. The update also adds keys for selecting text in fullscreen mode, and Claude Code can now restore a damaged settings file from a backup.</p>
+<div class="item-block example"><p class="block-label">Real-world example</p>
+<p>A support team using Claude Code on its help-desk tooling could write a hook that checks every attached file before the prompt goes through. It could warn if a log file seems to contain customer email addresses.</p></div>
+<div class="item-block use"><p class="block-label">How you could use it</p>
+<p>With hooks now able to see attachments, you could build checks that act on attached files, not just the typed text. For example, a hook could block oversized files, flag secrets or personal data, or record which files were shared in a session. If a settings file ever gets corrupted, it is now easier to recover.</p></div></li>
+</ol>
+</section>
+<section class="worth">
+<h2>Worth knowing</h2>
+<ol class="items">
+<li><h3><a href="https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/">Meet the new Gemini agent, built to stay steps ahead</a></h3>
+<p>Google introduced a new Gemini agent in select countries, meaning an assistant that can carry out multi-step tasks for you. It also brought new agentic abilities to Gemini Live, its real-time voice and camera assistant, globally at no cost. That free access makes it easy to try task-doing assistants without a paid plan.</p>
+<div class="item-block example"><p class="block-label">Real-world example</p>
+<p>A parent planning the week could talk to Gemini Live while looking through the fridge and have it help work through meal ideas and a shopping list step by step.</p></div>
+<div class="item-block use"><p class="block-label">How you could use it</p>
+<p>If you are designing an app with agent features, you could try Gemini&#39;s free agent tools to see what people now expect from a voice or task assistant. Treat it as a quick, no-cost way to test ideas before you build your own flow.</p></div></li>
+</ol>
+</section>
+<aside class="technique">
+<p class="kicker">Technique of the day</p>
+<h2>Retrieval of docs and context</h2>
+<p>Retrieval means fetching the right documents at the moment the AI needs them, instead of hoping it remembers. Models learn from data with a cutoff date, so their knowledge of libraries and APIs (the rules for how programs talk to each other) can be out of date. When you pull in current docs or project notes on demand, the answers are based on what is true today. It also keeps prompts lean, because you only include what the task actually needs.</p>
+<p class="try-label">Try it</p>
+<pre><code>In Claude Code, before asking for code that uses a library, try:
+&quot;First, find and read the current official docs for the library we&#39;re about to use.
+List the version you found and any recent changes that matter here.
+Then write the code using only what those docs describe.
+If the docs and your memory disagree, follow the docs and tell me where.&quot;</code></pre>
+</aside>
+</article>
+<nav class="back"><a href="../index.html">← All posts</a></nav>
+</main>
+<footer class="site">
+<p>Written by <a href="https://x.com/0xGug" rel="me">Gug</a> · <a href="https://x.com/0xGug" rel="me">@0xGug on X</a></p><p>A notebook from <a href="https://sliceanalytics.xyz/">Slice Analytics</a> · <a href="../feed.xml">RSS</a> · © 2026</p>
+</footer>
+</body>
+</html>
