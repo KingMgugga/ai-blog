@@ -6,7 +6,14 @@
 <description>What shipped in AI today, plus one technique to try.</description>
 <language>en</language>
 <atom:link href="https://ai.sliceanalytics.xyz/feed.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Wed, 16 Dec 2026 07:00:00 +0000</lastBuildDate>
+<lastBuildDate>Thu, 17 Dec 2026 07:00:00 +0000</lastBuildDate>
+<item>
+<title>Claude Code learns to listen for tool events, and a warning about model files</title>
+<link>https://ai.sliceanalytics.xyz/posts/2026-12-17.html</link>
+<guid isPermaLink="true">https://ai.sliceanalytics.xyz/posts/2026-12-17.html</guid>
+<pubDate>Thu, 17 Dec 2026 07:00:00 +0000</pubDate>
+<description>A useful Claude Code update, a real reason to be careful about which open models you download, and a simple habit that catches bugs before you do.</description>
+</item>
 <item>
 <title>Browser-only AI media, shared ChatGPT limits, and smarter Claude Code hooks</title>
 <link>https://ai.sliceanalytics.xyz/posts/2026-12-16.html</link>
@@ -139,13 +146,6 @@
 <guid isPermaLink="true">https://ai.sliceanalytics.xyz/posts/2026-11-26.html</guid>
 <pubDate>Thu, 26 Nov 2026 07:00:00 +0000</pubDate>
 <description>Today&#39;s Claude Code update lets connected tools bring their own skills, OpenAI reportedly tightens limits, and T3 Code adds scheduled agent workflows with sign-off steps.</description>
-</item>
-<item>
-<title>Skills that arrive with your tools, and agents that wait for your OK</title>
-<link>https://ai.sliceanalytics.xyz/posts/2026-11-25.html</link>
-<guid isPermaLink="true">https://ai.sliceanalytics.xyz/posts/2026-11-25.html</guid>
-<pubDate>Wed, 25 Nov 2026 07:00:00 +0000</pubDate>
-<description>Claude Code can now pick up skills straight from connected tool servers, and T3 Code adds multi-repo projects plus workflows that pause for approval.</description>
 </item>
 </channel>
 </rss>

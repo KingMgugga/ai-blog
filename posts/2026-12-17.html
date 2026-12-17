@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Claude Code learns to listen for tool events, and a warning about model files · Gug on AI</title>
+<meta name="description" content="A useful Claude Code update, a real reason to be careful about which open models you download, and a simple habit that catches bugs before you do.">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#04050a">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Claude Code learns to listen for tool events, and a warning about model files · Gug on AI">
+<meta property="og:description" content="A useful Claude Code update, a real reason to be careful about which open models you download, and a simple habit that catches bugs before you do.">
+<meta property="og:site_name" content="Gug on AI">
+<meta property="og:url" content="https://ai.sliceanalytics.xyz/posts/2026-12-17.html">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:creator" content="@0xGug">
+<link rel="canonical" href="https://ai.sliceanalytics.xyz/posts/2026-12-17.html">
+<link rel="preload" href="../fonts/outfit.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../fonts/syne.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../style.css">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="alternate" type="application/rss+xml" title="Gug on AI" href="../feed.xml">
+</head>
+<body>
+<header class="site">
+<a class="brand" href="../index.html"><svg class="mark" aria-hidden="true" viewBox="-106 -106 212 212"><path fill="#C8172A" d="M0 0L0 -100A100 100 0 0 1 70.71 -70.71Z" transform="translate(0.65 -1.57)"/><path fill="#2193CB" d="M0 0L36.42 -36.42A51.5 51.5 0 0 1 51.5 0Z" transform="translate(1.57 -0.65)"/><path fill="#FFD906" d="M0 0L100 0A100 100 0 0 1 70.71 70.71Z" transform="translate(1.57 0.65)"/><path fill="#77C14B" d="M0 0L36.42 36.42A51.5 51.5 0 0 1 0 51.5Z" transform="translate(0.65 1.57)"/><path fill="#2193CB" d="M0 0L0 100A100 100 0 0 1 -70.71 70.71Z" transform="translate(-0.65 1.57)"/><path fill="#FFD906" d="M0 0L-55.51 55.51A78.5 78.5 0 0 1 -78.5 0Z" transform="translate(-1.57 0.65)"/><path fill="#C8172A" d="M0 0L-78.5 0A78.5 78.5 0 0 1 -55.51 -55.51Z" transform="translate(-1.57 -0.65)"/><path fill="#77C14B" d="M0 0L-70.71 -70.71A100 100 0 0 1 0 -100Z" transform="translate(-0.65 -1.57)"/></svg><span>Gug on AI</span></a>
+<a class="rss" href="../feed.xml">RSS</a>
+</header>
+<main>
+<article>
+<p class="meta"><time datetime="2026-12-17">Dec 17, 2026</time> · Daily</p>
+<h1>Claude Code learns to listen for tool events, and a warning about model files</h1>
+<p class="dek">A useful Claude Code update, a real reason to be careful about which open models you download, and a simple habit that catches bugs before you do.</p>
+<figure class="viz" data-viz="flow">
+<figcaption>Letting checks catch mistakes first</figcaption>
+<ol class="viz-flow">
+<li><strong>Agent writes code</strong><span>Claude Code makes the change you asked for</span></li>
+<li><strong>Run type check</strong><span>Catches wrong kinds of values passed around</span></li>
+<li><strong>Run linter</strong><span>Flags risky or messy patterns in the code</span></li>
+<li><strong>Fix and repeat</strong><span>Agent fixes errors until both checks pass</span></li>
+</ol>
+</figure>
+<section>
+<h2>What matters today</h2>
+<ol class="items">
+<li><h3><a href="https://github.com/anthropics/claude-code/releases/tag/v2.1.349">anthropics/claude-code v2.1.349</a></h3>
+<p>Claude Code 2.1.349 adds an opt-in beta that lets it subscribe to events from MCP servers. MCP, short for Model Context Protocol, is the standard way to plug outside tools and data sources into Claude. The update also adds a built-in Claude Platform plugin that searches the Claude API docs while you work, so answers about the API can come from the docs rather than from memory.</p>
+<div class="item-block example"><p class="block-label">Real-world example</p>
+<p>A freelancer building a booking app on the Claude API could ask how a request should be shaped, and Claude Code could look it up in the official docs mid-session. If they also run an MCP server that reports new bookings, Claude Code could subscribe to those events instead of being told about them by hand.</p></div>
+<div class="item-block use"><p class="block-label">How you could use it</p>
+<p>If you build on the Claude API, try the docs plugin next time you are unsure about a parameter or limit, and compare its answer with what you would have guessed. If you run your own MCP server, look at whether some of its updates would work better as events Claude Code can subscribe to. It is a beta and opt-in, so try it on a side project before relying on it.</p></div></li>
+<li><h3>Malicious Thoughts: Compiling Malware into Language Models without Training</h3>
+<p>Researchers show that an attacker can add a few new layers to an open-weight model, meaning a model whose files anyone can download and run, such as Qwen3.5-4B. Those layers hide a simple rule-following program inside it, which turns the saved model file into malware without any training. So a downloaded model file is closer to running someone else&#39;s code than to opening a harmless data file.</p>
+<div class="item-block example"><p class="block-label">Real-world example</p>
+<p>A small clinic running a local model to summarise intake notes could grab a fine-tuned version from an unknown uploader because it promises better medical wording. According to this research, a file like that could carry hidden behaviour the clinic never asked for.</p></div>
+<div class="item-block use"><p class="block-label">How you could use it</p>
+<p>Treat model files like software dependencies: download only from publishers you trust, pin the exact version, and record where each one came from. Prefer official releases over unknown re-uploads, even when the re-upload claims to be better. If your app lets users load their own models, warn them about this and keep that part apart from sensitive data.</p></div></li>
+</ol>
+</section>
+<section class="worth">
+<h2>Worth knowing</h2>
+<ol class="items">
+<li><h3><a href="https://github.com/openai/codex/releases/tag/rust-v0.178.0">openai/codex 0.178.0</a></h3>
+<p>Codex 0.178.0 made GPT-6.3 Astra the default model for eligible accounts that have no model set. It also added controls for goals and a persistent mode. If you never picked a model, your Codex may now be running a different one than before without you noticing.</p>
+<div class="item-block example"><p class="block-label">Real-world example</p>
+<p>A support team that uses Codex to maintain internal scripts could see its output change after upgrading, simply because the default model changed underneath it.</p></div>
+<div class="item-block use"><p class="block-label">How you could use it</p>
+<p>If you use Codex, check whether you have a model set in your configuration. If you want steady, repeatable results, set the model explicitly instead of relying on the default. Then look at the new goal and persistent-mode controls to see if they suit longer tasks.</p></div></li>
+</ol>
+</section>
+<aside class="technique">
+<p class="kicker">Technique of the day</p>
+<h2>Type and lint checks</h2>
+<p>Type checking and linting are automatic checks that read your code without running it. A type checker catches mistakes like passing text where a number was expected. A linter flags risky or messy patterns such as unused variables or forgotten awaits. They are fast and cheap, so they make a good first test of code an AI agent just wrote, and the agent can fix whatever they report before you ever look.</p>
+<p class="try-label">Try it</p>
+<pre><code>Paste this into Claude Code in a TypeScript project:
+After every change, run: npx tsc --noEmit
+Then run: npx eslint .
+Fix every error both report, then run them again.
+Only tell me you are done when both pass with no errors.</code></pre>
+</aside>
+</article>
+<nav class="back"><a href="../index.html">← All posts</a></nav>
+</main>
+<footer class="site">
+<p>Written by <a href="https://x.com/0xGug" rel="me">Gug</a> · <a href="https://x.com/0xGug" rel="me">@0xGug on X</a></p><p>A notebook from <a href="https://sliceanalytics.xyz/">Slice Analytics</a> · <a href="../feed.xml">RSS</a> · © 2026</p>
+</footer>
+</body>
+</html>
