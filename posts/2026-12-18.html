@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>A local browser agent, safer MCP rules, and a warning about one big cloud project · Gug on AI</title>
+<meta name="description" content="Today has one tool you can run on your own machine, one safety upgrade for Claude Code, and one reminder to spread your risk across cloud accounts.">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#04050a">
+<meta property="og:type" content="article">
+<meta property="og:title" content="A local browser agent, safer MCP rules, and a warning about one big cloud project · Gug on AI">
+<meta property="og:description" content="Today has one tool you can run on your own machine, one safety upgrade for Claude Code, and one reminder to spread your risk across cloud accounts.">
+<meta property="og:site_name" content="Gug on AI">
+<meta property="og:url" content="https://ai.sliceanalytics.xyz/posts/2026-12-18.html">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:creator" content="@0xGug">
+<link rel="canonical" href="https://ai.sliceanalytics.xyz/posts/2026-12-18.html">
+<link rel="preload" href="../fonts/outfit.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../fonts/syne.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../style.css">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="alternate" type="application/rss+xml" title="Gug on AI" href="../feed.xml">
+</head>
+<body>
+<header class="site">
+<a class="brand" href="../index.html"><svg class="mark" aria-hidden="true" viewBox="-106 -106 212 212"><path fill="#C8172A" d="M0 0L0 -100A100 100 0 0 1 70.71 -70.71Z" transform="translate(0.65 -1.57)"/><path fill="#2193CB" d="M0 0L36.42 -36.42A51.5 51.5 0 0 1 51.5 0Z" transform="translate(1.57 -0.65)"/><path fill="#FFD906" d="M0 0L100 0A100 100 0 0 1 70.71 70.71Z" transform="translate(1.57 0.65)"/><path fill="#77C14B" d="M0 0L36.42 36.42A51.5 51.5 0 0 1 0 51.5Z" transform="translate(0.65 1.57)"/><path fill="#2193CB" d="M0 0L0 100A100 100 0 0 1 -70.71 70.71Z" transform="translate(-0.65 1.57)"/><path fill="#FFD906" d="M0 0L-55.51 55.51A78.5 78.5 0 0 1 -78.5 0Z" transform="translate(-1.57 0.65)"/><path fill="#C8172A" d="M0 0L-78.5 0A78.5 78.5 0 0 1 -55.51 -55.51Z" transform="translate(-1.57 -0.65)"/><path fill="#77C14B" d="M0 0L-70.71 -70.71A100 100 0 0 1 0 -100Z" transform="translate(-0.65 -1.57)"/></svg><span>Gug on AI</span></a>
+<a class="rss" href="../feed.xml">RSS</a>
+</header>
+<main>
+<article>
+<p class="meta"><time datetime="2026-12-18">Dec 18, 2026</time> · Daily</p>
+<h1>A local browser agent, safer MCP rules, and a warning about one big cloud project</h1>
+<p class="dek">Today has one tool you can run on your own machine, one safety upgrade for Claude Code, and one reminder to spread your risk across cloud accounts.</p>
+<figure class="viz" data-viz="flow">
+<figcaption>How running a model locally works</figcaption>
+<ol class="viz-flow">
+<li><strong>Install Ollama</strong><span>One free app that manages local models for you</span></li>
+<li><strong>Pull a model</strong><span>Download a model size your computer can handle</span></li>
+<li><strong>Run or call it</strong><span>Chat in the terminal or call it from code</span></li>
+<li><strong>Data stays home</strong><span>Prompts and answers never leave your machine</span></li>
+</ol>
+</figure>
+<section>
+<h2>What matters today</h2>
+<ol class="items">
+<li><h3><a href="https://github.com/ollama/ollama/releases/tag/v0.40.24">ollama/ollama v0.40.24</a></h3>
+<p>Ollama is a free tool for running AI models on your own computer. Its latest version can now run MolmoWeb2 from Ai2, an open browser agent that looks at screenshots of web pages and completes tasks on them. It comes in four sizes, 2B, 4B, 9B and 27B, where B means billions of parameters, a rough measure of model size. That means you can try web automation without sending your screens to a cloud service.</p>
+<div class="item-block example"><p class="block-label">Real-world example</p>
+<p>A small online shop could have the agent visit a few supplier websites each morning and note which items are back in stock. All of this would run on a laptop in the back office, not on an outside service.</p></div>
+<div class="item-block use"><p class="block-label">How you could use it</p>
+<p>You could build a small web-task helper that runs entirely on one machine. That suits sites where you would rather not share screenshots with an outside provider. Start with the 2B or 4B size on a normal laptop and move up only if it struggles. Keep a person checking anything that submits forms or spends money.</p></div></li>
+<li><h3><a href="https://github.com/anthropics/claude-code/releases/tag/v2.1.352">anthropics/claude-code v2.1.352</a></h3>
+<p>Claude Code 2.1.352 lets you set deny or ask rules on individual parameters of MCP tools. MCP, the Model Context Protocol, is the standard way to plug outside tools into Claude. Before, you mostly allowed or blocked a whole tool. Now you can block or require approval for one risky option while leaving the rest open. The release also adds /code-review --stack for stacked branches, which are a chain of branches that build on each other, and tabs in /diff.</p>
+<div class="item-block example"><p class="block-label">Real-world example</p>
+<p>A support team&#39;s database tool could stay free to run read queries, but ask for approval any time the agent sets a parameter that deletes or edits records.</p></div>
+<div class="item-block use"><p class="block-label">How you could use it</p>
+<p>Go through the MCP tools you have connected and find the one or two parameters that could do real damage, such as delete flags, write targets or recipient addresses. Put ask or deny rules on just those. Then you can give the agent more freedom everywhere else. If you work in stacked branches, try /code-review --stack to review the whole chain together.</p></div></li>
+<li><h3><a href="https://canarics.com/blog/google-suspended-our-gcp-project">Google suspended our whole GCP project on a suspected Gemini terms violation</a></h3>
+<p>A team reports that Google suspended their entire Google Cloud Platform project over a suspected breach of the Gemini terms. The suspension took down everything in that project, not just the AI part. It set off a large discussion about how much risk comes from keeping everything with one provider in one place.</p>
+<div class="item-block example"><p class="block-label">Real-world example</p>
+<p>A freelancer who runs a client&#39;s website, database and Gemini-powered chatbot in the same cloud project could lose all three at once if the AI usage gets flagged.</p></div>
+<div class="item-block use"><p class="block-label">How you could use it</p>
+<p>Keep experimental AI API usage in a separate project from your production hosting and data. Keep backups of important data somewhere outside that provider. Write down how you would switch to a different model provider if your access stopped tomorrow.</p></div></li>
+</ol>
+</section>
+<section class="worth">
+<h2>Worth knowing</h2>
+<ol class="items">
+<li><h3><a href="https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/">Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1</a></h3>
+<p>Google DeepMind introduced Gemini Live 1 and Gemini Live Duplex 1, aimed at more natural spoken conversations. Full-duplex means both sides can talk and listen at the same time, the way people interrupt and overlap, instead of taking strict turns.</p>
+<div class="item-block example"><p class="block-label">Real-world example</p>
+<p>A clinic&#39;s phone line could let a caller cut in with &#39;sorry, Tuesday not Thursday&#39; halfway through the assistant&#39;s sentence, and the conversation would carry on smoothly.</p></div>
+<div class="item-block use"><p class="block-label">How you could use it</p>
+<p>If you have a voice feature that feels stiff because users must wait for the bot to finish, these models are worth testing. Booking lines, practice conversations and hands-free help are good places to start.</p></div></li>
+</ol>
+</section>
+<aside class="technique">
+<p class="kicker">Technique of the day</p>
+<h2>Local models</h2>
+<p>Running a model locally means the AI runs on your own computer instead of on a company&#39;s servers. Your data stays on your machine, there is no per-request bill, and it keeps working offline. The trade-off is that the models small enough for a normal laptop are usually less capable than the big cloud ones. Tools like Ollama handle the download and setup, so getting started takes a few minutes.</p>
+<p class="try-label">Try it</p>
+<pre><code>Install Ollama, pick any small model from its library, then:
+ollama pull &lt;model-name&gt;
+ollama run &lt;model-name&gt; &quot;Summarize this in 3 bullets: &lt;paste a short note&gt;&quot;
+Your own app can call the same model through Ollama&#39;s local web address:
+curl http://localhost:11434/api/generate -d &#39;{&quot;model&quot;:&quot;&lt;model-name&gt;&quot;,&quot;prompt&quot;:&quot;Hello&quot;}&#39;</code></pre>
+</aside>
+</article>
+<nav class="back"><a href="../index.html">← All posts</a></nav>
+</main>
+<footer class="site">
+<p>Written by <a href="https://x.com/0xGug" rel="me">Gug</a> · <a href="https://x.com/0xGug" rel="me">@0xGug on X</a></p><p>A notebook from <a href="https://sliceanalytics.xyz/">Slice Analytics</a> · <a href="../feed.xml">RSS</a> · © 2026</p>
+</footer>
+</body>
+</html>
