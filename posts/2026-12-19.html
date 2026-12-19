@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Skills over MCP in Claude Code, live video chat, and a big model on one GPU · Gug on AI</title>
+<meta name="description" content="Three things worth trying this month: skills delivered through tool servers in Claude Code, a real-time video model from OpenAI, and a home-GPU speed report.">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#04050a">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Skills over MCP in Claude Code, live video chat, and a big model on one GPU · Gug on AI">
+<meta property="og:description" content="Three things worth trying this month: skills delivered through tool servers in Claude Code, a real-time video model from OpenAI, and a home-GPU speed report.">
+<meta property="og:site_name" content="Gug on AI">
+<meta property="og:url" content="https://ai.sliceanalytics.xyz/posts/2026-12-19.html">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:creator" content="@0xGug">
+<link rel="canonical" href="https://ai.sliceanalytics.xyz/posts/2026-12-19.html">
+<link rel="preload" href="../fonts/outfit.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../fonts/syne.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../style.css">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="alternate" type="application/rss+xml" title="Gug on AI" href="../feed.xml">
+</head>
+<body>
+<header class="site">
+<a class="brand" href="../index.html"><svg class="mark" aria-hidden="true" viewBox="-106 -106 212 212"><path fill="#C8172A" d="M0 0L0 -100A100 100 0 0 1 70.71 -70.71Z" transform="translate(0.65 -1.57)"/><path fill="#2193CB" d="M0 0L36.42 -36.42A51.5 51.5 0 0 1 51.5 0Z" transform="translate(1.57 -0.65)"/><path fill="#FFD906" d="M0 0L100 0A100 100 0 0 1 70.71 70.71Z" transform="translate(1.57 0.65)"/><path fill="#77C14B" d="M0 0L36.42 36.42A51.5 51.5 0 0 1 0 51.5Z" transform="translate(0.65 1.57)"/><path fill="#2193CB" d="M0 0L0 100A100 100 0 0 1 -70.71 70.71Z" transform="translate(-0.65 1.57)"/><path fill="#FFD906" d="M0 0L-55.51 55.51A78.5 78.5 0 0 1 -78.5 0Z" transform="translate(-1.57 0.65)"/><path fill="#C8172A" d="M0 0L-78.5 0A78.5 78.5 0 0 1 -55.51 -55.51Z" transform="translate(-1.57 -0.65)"/><path fill="#77C14B" d="M0 0L-70.71 -70.71A100 100 0 0 1 0 -100Z" transform="translate(-0.65 -1.57)"/></svg><span>Gug on AI</span></a>
+<a class="rss" href="../feed.xml">RSS</a>
+</header>
+<main>
+<article>
+<p class="meta"><time datetime="2026-12-19">Dec 19, 2026</time> · Daily</p>
+<h1>Skills over MCP in Claude Code, live video chat, and a big model on one GPU</h1>
+<p class="dek">Three things worth trying this month: skills delivered through tool servers in Claude Code, a real-time video model from OpenAI, and a home-GPU speed report.</p>
+<figure class="viz" data-viz="flow">
+<figcaption>How a skill gets used</figcaption>
+<ol class="viz-flow">
+<li><strong>You ask</strong><span>You give the assistant a normal request in plain words.</span></li>
+<li><strong>Descriptions checked</strong><span>It scans short skill descriptions, not the full instructions.</span></li>
+<li><strong>Skill loads</strong><span>When one matches, its full instructions are read in.</span></li>
+<li><strong>Task done your way</strong><span>The assistant follows your saved steps and format.</span></li>
+</ol>
+</figure>
+<section>
+<h2>What matters today</h2>
+<ol class="items">
+<li><h3><a href="https://github.com/anthropics/claude-code/releases/tag/v2.1.353">anthropics/claude-code v2.1.353</a></h3>
+<p>The latest Claude Code release makes skills that come from MCP servers generally available. MCP, the Model Context Protocol, is a standard way to plug outside tools into an AI assistant, and a skill is a packaged set of instructions the assistant loads when a task needs it. The same release adds an earlier_results field to the JSON output, a ctrl+x d shortcut to deny an action that was blocked, and image thumbnails in fullscreen transcripts.</p>
+<div class="item-block example"><p class="block-label">Real-world example</p>
+<p>A small accounting firm could run one internal tool server that offers both a connection to its bookkeeping system and a skill explaining how month-end reports should be laid out. Anyone on the team who connects Claude Code to that server would get both, without copying instruction files around.</p></div>
+<div class="item-block use"><p class="block-label">How you could use it</p>
+<p>If you already run or use an MCP server, you could bundle your team&#39;s how-to instructions with it as skills, so the tools and the know-how travel together. If you script Claude Code and read its JSON output, check whether the new earlier_results field gives your script context it was missing. When Claude stops on a blocked action, the ctrl+x d shortcut gives you a quick way to say no and move on.</p></div></li>
+<li><h3><a href="https://openai.com/index/introducing-gpt-live-1-2/">GPT‑Live‑1.2 with full-duplex video</a></h3>
+<p>OpenAI announced GPT-Live-1.2, which supports full-duplex video for real-time interaction. Full-duplex means both sides can send at the same time, like a phone call where you can interrupt each other, rather than taking turns. That makes conversations that mix speech and live video feel much closer to talking with a person.</p>
+<div class="item-block example"><p class="block-label">Real-world example</p>
+<p>A bike repair shop could let customers point their phone at a squeaky brake and talk it through live, with the assistant watching and answering mid-sentence instead of waiting for a recorded clip to finish.</p></div>
+<div class="item-block use"><p class="block-label">How you could use it</p>
+<p>If you have built a voice or chat helper that works in slow turns, this is worth testing for anything where seeing the problem matters, such as setup help, cooking guidance or hands-on troubleshooting. Before planning around it, check whether it is available in the plan or interface you actually use, since the announcement here does not cover pricing or access.</p></div></li>
+<li><h3><a href="https://github.com/V3sr/chonk.cpp">Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B)</a></h3>
+<p>A Show HN post reports running Mistral 5 Nano, a 95 billion parameter model, at 107.9 tokens per second on a single RTX 3090 graphics card. Tokens are the word pieces a model reads and writes, so that is fast enough to feel responsive. The RTX 3090 is an older consumer card, which suggests a sizable model can run well on hardware some builders already own.</p>
+<div class="item-block example"><p class="block-label">Real-world example</p>
+<p>A small clinic that cannot send patient notes to an outside service could run a model like this on one office machine to draft summaries, keeping everything on site.</p></div>
+<div class="item-block use"><p class="block-label">How you could use it</p>
+<p>If cost or privacy has kept you on cloud APIs, read the post&#39;s setup and try it on a card you have before buying anything. You could route private or high-volume tasks to a local model and keep cloud models for the hardest jobs. Treat this as one person&#39;s result and measure speed and quality on your own tasks.</p></div></li>
+</ol>
+</section>
+
+<aside class="technique">
+<p class="kicker">Technique of the day</p>
+<h2>Skill use</h2>
+<p>A skill is a small package of instructions, and sometimes helper scripts, that teaches an AI assistant how to do one kind of task your way. Each skill has a short description, and the assistant reads only those descriptions until a task matches one. Then it loads the full instructions and follows them. This keeps everyday conversations light while still letting the assistant follow detailed rules when it needs them.</p>
+<p class="try-label">Try it</p>
+<pre><code>In a project, create the file .claude/skills/release-notes/SKILL.md with:
+---
+name: release-notes
+description: Use when asked to write release notes from recent changes.
+---
+Read the recent commit messages. Group them into Added, Changed and Fixed.
+Write one plain sentence per change, for non-technical readers.
+Then ask Claude Code: write release notes for my last five commits.</code></pre>
+</aside>
+</article>
+<nav class="back"><a href="../index.html">← All posts</a></nav>
+</main>
+<footer class="site">
+<p>Written by <a href="https://x.com/0xGug" rel="me">Gug</a> · <a href="https://x.com/0xGug" rel="me">@0xGug on X</a></p><p>A notebook from <a href="https://sliceanalytics.xyz/">Slice Analytics</a> · <a href="../feed.xml">RSS</a> · © 2026</p>
+</footer>
+</body>
+</html>
